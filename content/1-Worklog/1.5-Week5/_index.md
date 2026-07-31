@@ -8,23 +8,27 @@ pre: " <b> 1.5. </b> "
 
 ### Week 5 Objectives:
 
-- Enable the backend to receive command requests from the Dashboard.
-- Develop mechanisms for IoT edge devices to fetch and execute pending commands.
-- Establish full bi-directional communication between the Python Simulator and the Cloud architecture.
+- Focus on cost optimization, backup, and cleaning the AWS environment.
+- Finalize deployment, monitoring, and documentation workflows.
+- Strengthen resource management skills after lab practice.
 
-### Tasks to be carried out this week:
+### Tasks for the week:
 
-| Day | Task | Start Date | Completion Date | Reference Material |
-| :-- | :--- | :--------- | :-------------- | :----------------- |
-| 1   | **POST /command:** Create API endpoint for Dashboard to send commands (e.g., Fan ON/OFF, Curtain OPEN). | 13/07/2026 | 14/07/2026 | FastAPI Docs |
-| 2   | **Command Queue:** Implement logic in PostgreSQL to queue pending commands for specific devices. | 15/07/2026 | 15/07/2026 | PostgreSQL Docs |
-| 3   | **Device Polling:** Update Python Simulator to GET pending commands periodically and acknowledge execution. | 16/07/2026 | 17/07/2026 | Python Requests Docs |
-| 4   | **Command Logging:** Ensure all executed commands are logged in CloudWatch for audit trails. | 18/07/2026 | 19/07/2026 | AWS CloudWatch Docs |
-| 5   | **System Review:** Team sync to ensure backend is robust before frontend integration. | 18/07/2026 | 19/07/2026 | System Architecture Docs |
+| Day | Task | Start Date | Completion Date |
+| :-- | :--- | :--------- | :-------------- |
+| 1 | **Cost analysis:** Review AWS billing, identify costly resources, and make adjustments. | 13/07/2026 | 13/07/2026 |
+| 2 | **Advanced backup:** Configure automated snapshots for EC2/RDS and lifecycle policies for S3. | 14/07/2026 | 15/07/2026 |
+| 3 | **Storage optimization:** Move infrequently used data to lower-cost storage and remove redundant files. | 15/07/2026 | 15/07/2026 |
+| 4 | **Full cleanup:** Clean up leftover resources, delete unused test services, and review the budget. | 16/07/2026 | 16/07/2026 |
+| 5 | **Final report:** Document the work log, lessons learned, lab notes, and next steps. | 17/07/2026 | 17/07/2026 |
 
-### Week 5 Achievements:
+### Week 5 Results:
 
-- **Bi-directional Communication:** Full bi-directional communication established between Simulator and Cloud.
-- **Command Endpoints:** Successfully created API endpoints for remote device control operations (Fan, Curtain).
-- **Queue Mechanism:** Designed a reliable PostgreSQL queuing logic for managing pending IoT device commands.
-- **Audit Logging:** Integrated CloudWatch to maintain complete audit trails for all executed commands.
+- Optimized costs and identified the main cost drivers.
+- Set up automated backups, snapshots, and lifecycle policies.
+- Cleaned the AWS environment to prevent unnecessary spending.
+- Completed the practice report and learning summary for weeks 1-5.
+
+---
+
+👉 **Conclusion:** Week 5 concluded the initial AWS practice cycle with a focus on cost optimization, backup, and cleanup to keep the environment clean, secure, and efficient.

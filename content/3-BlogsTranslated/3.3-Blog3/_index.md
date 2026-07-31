@@ -8,7 +8,7 @@ pre: " <b> 3.3. </b> "
 
 # **Process millions of observability events with Apache Flink and write directly to Prometheus**
 
-_by Lorenzo Nicora and Francisco Morillo on 09 APR 2025 in Amazon Managed Grafana, Amazon Managed Service for Apache Flink, Amazon Managed Service for Prometheus, Analytics, Internet of Things, Open Source_
+_This blog was inspired by Lorenzo Nicora and Francisco Morillo on 09 APR 2025 in Amazon Managed Grafana, Amazon Managed Service for Apache Flink, Amazon Managed Service for Prometheus, Analytics, Internet of Things, Open Source_
 
 AWS recently announced support for a new Apache Flink connector for Prometheus. The new connector, contributed by AWS to the Flink open source project, adds Prometheus and Amazon Managed Service for Prometheus as a new destination for Flink.
 
@@ -167,25 +167,3 @@ For more information about running Flink, Prometheus, and Grafana on AWS, see th
 *   Amazon Managed Grafana
 
 For more information about the Flink Prometheus integration, see the Apache Flink documentation.
-
-## **About the authors**
-
-<div style="display:flex; flex-direction:column; gap:1rem;">
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.3-Blog3/image_8.jpg" alt="Lorenzo Nicora" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Lorenzo Nicora</strong><br/>
-      Lorenzo Nicora works as Senior Streaming Solution Architect at AWS, helping customers across EMEA. He has been building cloud-centered, data-intensive systems for over 25 years, working across industries both through consultancies and product companies. He has used open-source technologies extensively and contributed to several projects, including Apache Flink, and is the maintainer of the Flink Prometheus connector.
-    </div>
-  </div>
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.3-Blog3/image_9.jpg" alt="Francisco Morillo" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Francisco Morillo</strong><br/>
-      Francisco Morillo is a Senior Streaming Solutions Architect at AWS. Francisco works with AWS customers, helping them design real-time analytics architectures using AWS services, supporting Amazon MSK and Amazon Managed Service for Apache Flink. He is also a main contributor to the Flink Prometheus connector.
-    </div>
-  </div>
-
-</div>

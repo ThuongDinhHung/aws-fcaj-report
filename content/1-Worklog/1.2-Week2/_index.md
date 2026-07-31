@@ -8,24 +8,26 @@ pre: " <b> 1.2. </b> "
 
 ### Week 2 Objectives:
 
-- Provision PostgreSQL on AWS RDS.
-- Initialize the FastAPI backend structure.
+- Practice with AWS resources: IAM, EC2, S3, and RDS.
+- Complete basic labs to understand resource creation and management workflows.
+- Learn how to clean up resources after testing.
 
-### Tasks to be carried out this week:
+### Tasks for the week:
 
 | Day | Task | Start Date | Completion Date |
 | :-- | :--- | :--------- | :-------------- |
-| 1 | **Database Schema:** Design relational tables for Buildings, Telemetry History, and Commands. | 22/06/2026 | 22/06/2026 |
-| 2 | **AWS RDS Setup:** Deploy PostgreSQL RDS instance in private subnet, configure inbound rules from EC2 only. | 23/06/2026 | 24/06/2026 |
-| 3 | **FastAPI Init:** Backend Engineer initializes FastAPI project, configures SQLAlchemy and Pydantic schemas. | 25/06/2026 | 26/06/2026 |
-| 4 | **Database Migration:** Set up Alembic for schema migrations and execute first migration to RDS. | 25/06/2026 | 27/06/2026 |
-| 5 | **CI/CD Draft:** Draft deployment scripts to pull code and restart systemctl services on EC2. | 28/06/2026 | 28/06/2026 |
+| 1 | **IAM & permissions:** Create IAM users, roles, and policies with least privilege. | 22/06/2026 | 22/06/2026 |
+| 2 | **Basic EC2:** Launch a Linux EC2 instance, SSH into the server, and install a light web server. | 23/06/2026 | 24/06/2026 |
+| 3 | **S3 static website:** Create an S3 bucket, configure a static website, and upload demo content. | 24/06/2026 | 24/06/2026 |
+| 4 | **RDS trial:** Deploy a PostgreSQL RDS instance, configure connectivity, and test queries. | 25/06/2026 | 26/06/2026 |
+| 5 | **Lab cleanup:** Delete unnecessary test resources, clean up S3, EC2, and snapshots. | 26/06/2026 | 26/06/2026 |
 
-### Week 2 Achievements:
+### Week 2 Results:
 
-- Database schema deployed.
-- Backend server actively running on EC2.
+- Completed basic AWS resource labs.
+- Understood the setup, testing, and cleanup process for resources.
+- Built a foundation for deploying a real website and backup in the next week.
 
 ---
 
-👉 **Outcome:** After Week 2, the relational database and foundational REST API structure are successfully established, preparing the system for data ingestion in Week 3.
+👉 **Conclusion:** Week 2 moved from onboarding to hands-on AWS service practice, including resource creation, testing, and cleanup after labs.

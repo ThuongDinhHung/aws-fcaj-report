@@ -8,7 +8,7 @@ pre: " <b> 3.3. </b> "
 
 # **Xử lý hàng triệu sự kiện observability với Apache Flink và ghi trực tiếp vào Prometheus**
 
-_bởi Lorenzo Nicora và Francisco Morillo vào ngày 09 THÁNG 4 NĂM 2025 trong Amazon Managed Grafana, Amazon Managed Service for Apache Flink, Amazon Managed Service for Prometheus, Analytics, Internet of Things, Open Source_
+_Bài blog này được tham khảo từ Lorenzo Nicora và Francisco Morillo vào ngày 09 THÁNG 4 NĂM 2025 trong Amazon Managed Grafana, Amazon Managed Service for Apache Flink, Amazon Managed Service for Prometheus, Analytics, Internet of Things, Open Source_
 
 AWS gần đây đã công bố hỗ trợ một trình kết nối (connector) Apache Flink mới cho Prometheus. Trình kết nối mới này, được AWS đóng góp cho dự án mã nguồn mở Flink, bổ sung Prometheus và Amazon Managed Service for Prometheus làm điểm đến mới cho Flink.
 
@@ -167,25 +167,3 @@ Việc trực tiếp trực quan hóa và phân tích dữ liệu có độ đa 
 *   Amazon Managed Grafana
 
 Để biết thêm thông tin về việc tích hợp Flink Prometheus, hãy xem tài liệu của Apache Flink.
-
-## **Về các tác giả**
-
-<div style="display:flex; flex-direction:column; gap:1rem;">
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.3-Blog3/image_8.jpg" alt="Lorenzo Nicora" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Lorenzo Nicora</strong><br/>
-      Lorenzo Nicora làm việc với tư cách là Kiến trúc sư Giải pháp Luồng cao cấp (Senior Streaming Solution Architect) tại AWS, giúp đỡ khách hàng trên khắp khu vực EMEA. Anh đã dành hơn 25 năm xây dựng các hệ thống chuyên sâu về dữ liệu, tập trung vào đám mây, làm việc trong nhiều ngành công nghiệp thông qua cả các công ty tư vấn và công ty sản phẩm. Anh đã sử dụng rộng rãi các công nghệ mã nguồn mở và đóng góp cho một số dự án, bao gồm Apache Flink, đồng thời là người duy trì trình kết nối Flink Prometheus.
-    </div>
-  </div>
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.3-Blog3/image_9.jpg" alt="Francisco Morillo" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Francisco Morillo</strong><br/>
-      Francisco Morillo là một Kiến trúc sư Giải pháp Luồng (Streaming Solutions Architect) cao cấp tại AWS. Francisco làm việc với các khách hàng của AWS, giúp họ thiết kế kiến trúc phân tích thời gian thực bằng các dịch vụ của AWS, hỗ trợ Amazon MSK và Amazon Managed Service for Apache Flink. Anh cũng là một cộng tác viên chính cho trình kết nối Flink Prometheus.
-    </div>
-  </div>
-
-</div>

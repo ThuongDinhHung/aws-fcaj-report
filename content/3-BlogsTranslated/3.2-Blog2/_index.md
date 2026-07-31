@@ -8,7 +8,7 @@ pre: " <b> 3.2. </b> "
 
 # **Optimize industrial IoT analytics with Amazon Data Firehose and Amazon S3 Tables with Apache Iceberg**
 
-_by Ashok Padmanabhan, Joyson Neville Lewis, and Anil Vure on 25 JUL 2025 in Amazon Data Firehose, Amazon S3 Tables, Analytics, AWS IoT Greengrass, Internet of Things, Technical How-to_
+_This blog was inspired by Ashok Padmanabhan, Joyson Neville Lewis, and Anil Vure on 25 JUL 2025 in Amazon Data Firehose, Amazon S3 Tables, Analytics, AWS IoT Greengrass, Internet of Things, Technical How-to_
 
 Manufacturing organizations are racing to digitize their operations through Industry 4.0 initiatives. A key challenge they face is capturing, processing, and analyzing real-time data from industrial equipment to enable data-driven decision making.
 
@@ -205,33 +205,3 @@ Amazon Data Firehose Developer Guide
 Working with Amazon S3 Tables and table buckets
 
 Build a data lake for streaming data with Amazon S3 Tables and Amazon Data Firehose
-
-## **About the authors**
-
-<div style="display:flex; flex-direction:column; gap:1rem;">
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.2-Blog2/image_6.jpg" alt="Joyson Neville Lewis" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Joyson Neville Lewis</strong><br/>
-      Joyson Neville Lewis is a Sr. Conversational AI Architect with AWS Professional Services. Joyson worked as a Software/Data engineer before diving into the Conversational AI and Industrial IoT space. He assists AWS customers to materialize their AI visions using Voice Assistant/Chatbot and IoT solutions.
-    </div>
-  </div>
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.2-Blog2/image_7.jpg" alt="Anil Vure" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Anil Vure</strong><br/>
-      Anil Vure is a Sr. IoT Data Architect with AWS Professional services. Anil has extensive experience building large-scale data platforms and works with manufacturing customers designing high-speed data ingestion systems.
-    </div>
-  </div>
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.2-Blog2/image_8.jpg" alt="Ashok Padmanabhan" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Ashok Padmanabhan</strong><br/>
-      Ashok Padmanabhan is a Sr. IoT Data Architect with AWS Professional Services. Ashok primarily works with manufacturing and automotive customers to design and build Industry 4.0 solutions.
-    </div>
-  </div>
-  
-</div>

@@ -8,7 +8,7 @@ pre: " <b> 3.2. </b> "
 
 # **Tối ưu hóa phân tích dữ liệu IoT công nghiệp với Amazon Data Firehose và Amazon S3 Tables cùng Apache Iceberg**
 
-_bởi Ashok Padmanabhan, Joyson Neville Lewis, và Anil Vure vào ngày 25 THÁNG 7 NĂM 2025 trong Amazon Data Firehose, Amazon S3 Tables, Analytics, AWS IoT Greengrass, Internet of Things, Technical How-to_
+_Bài blog này được tham khảo từ Ashok Padmanabhan, Joyson Neville Lewis, và Anil Vure vào ngày 25 THÁNG 7 NĂM 2025 trong Amazon Data Firehose, Amazon S3 Tables, Analytics, AWS IoT Greengrass, Internet of Things, Technical How-to_
 
 Các tổ chức sản xuất đang chạy đua để số hóa hoạt động của họ thông qua các sáng kiến Công nghiệp 4.0. Một thách thức chính mà họ phải đối mặt là việc thu thập, xử lý và phân tích dữ liệu thời gian thực từ các thiết bị công nghiệp để cho phép ra quyết định dựa trên dữ liệu.
 
@@ -203,33 +203,3 @@ Hướng dẫn dành cho nhà phát triển Amazon Data Firehose
 Làm việc với Amazon S3 Tables và table buckets
 
 Xây dựng data lake cho dữ liệu truyền phát bằng Amazon S3 Tables và Amazon Data Firehose
-
-## **Về các tác giả**
-
-<div style="display:flex; flex-direction:column; gap:1rem;">
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.2-Blog2/image_6.jpg" alt="Joyson Neville Lewis" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Joyson Neville Lewis</strong><br/>
-      Joyson Neville Lewis là Kiến trúc sư Trí tuệ nhân tạo Đàm thoại (Conversational AI Architect) cấp cao tại AWS Professional Services. Joyson từng làm Kỹ sư Phần mềm/Dữ liệu trước khi lấn sân sang lĩnh vực AI Đàm thoại và IoT Công nghiệp. Anh hỗ trợ các khách hàng của AWS hiện thực hóa tầm nhìn AI của họ bằng cách sử dụng Trợ lý giọng nói/Chatbot và các giải pháp IoT.
-    </div>
-  </div>
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.2-Blog2/image_7.jpg" alt="Anil Vure" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Anil Vure</strong><br/>
-      Anil Vure là Kiến trúc sư Dữ liệu IoT cấp cao tại AWS Professional services. Anil có nhiều kinh nghiệm trong việc xây dựng các nền tảng dữ liệu quy mô lớn và làm việc với các khách hàng trong ngành sản xuất để thiết kế các hệ thống thu thập dữ liệu tốc độ cao.
-    </div>
-  </div>
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.2-Blog2/image_8.jpg" alt="Ashok Padmanabhan" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Ashok Padmanabhan</strong><br/>
-      Ashok Padmanabhan là Kiến trúc sư Dữ liệu IoT cấp cao tại AWS Professional Services. Ashok chủ yếu làm việc với các khách hàng trong ngành sản xuất và ô tô để thiết kế và xây dựng các giải pháp Công nghiệp 4.0.
-    </div>
-  </div>
-  
-</div>

@@ -6,27 +6,28 @@ chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-### Mục tiêu tuần 3:
+### Mục tiêu Tuần 3:
 
-- Xây dựng và kiểm thử các API endpoint để thu thập dữ liệu viễn trắc (telemetry ingestion).
-- Thiết kế và triển khai các RESTful API endpoint bằng FastAPI.
-- Thiết lập cơ chế xác thực dữ liệu chặt chẽ bằng Pydantic để từ chối các payload không hợp lệ.
-- Phát triển tính năng truy xuất dữ liệu lịch sử có hỗ trợ phân trang (pagination).
-- Đảm bảo độ tin cậy của API thông qua kiểm thử Postman toàn diện và giám sát bằng AWS CloudWatch.
+- Triển khai website thực tế trên AWS bằng S3 hoặc EC2.
+- Thiết lập backup cơ bản cho dữ liệu và website.
+- Thực hành các khái niệm AWS liên quan tới hosting, DNS, và chi phí.
 
-### Công việc thực hiện trong tuần này:
+### Các công việc thực hiện trong tuần:
 
-| Day | Task | Start Date | Completion Date | Reference Material |
-| :-- | :--- | :--------- | :-------------- | :----------------- |
-| 1   | **POST /telemetry:** Phát triển endpoint để nhận dữ liệu nhiệt độ, độ ẩm, ánh sáng và trạng thái thiết bị. | 29/06/2026 | 30/06/2026 | Tài liệu API Backend |
-| 2   | **Data Validation:** Triển khai các validator bằng Pydantic để từ chối các payload dữ liệu không đúng định dạng. | 01/07/2026 | 01/07/2026 | Tài liệu FastAPI & Pydantic |
-| 3   | **GET /telemetry:** Phát triển các endpoint để lấy trạng thái mới nhất và dữ liệu lịch sử có phân trang. | 02/07/2026 | 03/07/2026 | Tài liệu API Backend |
-| 4   | **Postman Testing:** Viết và thực thi các bộ kiểm thử Postman toàn diện cho API. | 04/07/2026 | 04/07/2026 | Bộ kiểm thử Postman |
-| 5   | **CloudWatch Logs:** Cloud Engineer tích hợp AWS CloudWatch để giám sát tỷ lệ lỗi của API. | 05/07/2026 | 05/07/2026 | Tài liệu AWS CloudWatch |
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành |
+| :-- | :--- | :--------- | :-------------- |
+| 1 | **Thiết kế website demo:** Chuẩn bị nội dung và cấu trúc website đơn giản. | 29/06/2026 | 30/06/2026 |
+| 2 | **Triển khai hosting:** Cài đặt website trên S3 static website hoặc EC2 + Apache/Nginx. | 30/06/2026 | 30/06/2026 |
+| 3 | **Cấu hình DNS:** Thiết lập Route 53 hoặc bản ghi CNAME/A cho tên miền thử nghiệm. | 01/07/2026 | 01/07/2026 |
+| 4 | **Thiết lập backup:** Bật S3 versioning, tạo snapshot RDS/EC2 và kiểm tra restore. | 02/07/2026 | 02/07/2026 |
+| 5 | **Tối ưu chi phí:** Kiểm tra chi phí hosting, xóa resource không cần thiết và cấu hình cảnh báo billing. | 03/07/2026 | 03/07/2026 |
 
-### Thành tựu Tuần 3:
+### Kết quả Tuần 3:
 
-- **Phát triển API:** Backend nhận và xác thực thành công dữ liệu JSON.
-- **Tích hợp Database:** Dữ liệu sau khi xác thực được lưu trữ chính xác vào cơ sở dữ liệu PostgreSQL.
-- **Xác thực dữ liệu:** Triển khai thành công Pydantic schema để loại bỏ các payload IoT lỗi.
-- **Kiểm thử & Giám sát:** Hoàn thành bộ kiểm thử API trên Postman và tích hợp AWS CloudWatch để theo dõi tỷ lệ lỗi.
+- Website thực tế đã được triển khai và truy cập được.
+- Đã thiết lập cơ chế backup dữ liệu, snapshot và versioning.
+- Đã thực hành cấu hình DNS và kiểm soát chi phí.
+
+---
+
+👉 **Kết luận:** Tuần 3 tập trung vào việc đưa website lên môi trường AWS thực tế, bảo vệ dữ liệu bằng backup và chuẩn hoá quy trình quản lý chi phí.

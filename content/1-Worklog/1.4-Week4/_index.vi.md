@@ -6,25 +6,28 @@ chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-### Mục tiêu tuần 4:
+### Mục tiêu Tuần 4:
 
-- Phát triển **Python Simulator** để đóng vai trò như các thiết bị edge YOLO Uno/ESP32 cho hệ thống Enterprise IoT Cloud Dashboard.
-- Thiết lập cơ chế đáng tin cậy để tạo và truyền dữ liệu viễn trắc (telemetry) mô phỏng trực tiếp đến backend trên EC2.
-- Đảm bảo độ bền bỉ của hệ thống thông qua xử lý đa luồng (multi-threading), bắt lỗi và kiểm thử tích hợp toàn trình.
+- Thực hiện các bài lab AWS nâng cao và luyện tập với nhiều loại resource.
+- Cấu hình giám sát đơn giản và kiểm tra tính năng cleanup tài nguyên.
+- Luyện tập tối ưu hóa sử dụng và giảm chi phí sau lab.
 
-### Công việc thực hiện trong tuần này:
+### Các công việc thực hiện trong tuần:
 
-| Day | Task | Start Date | Completion Date | Reference Material |
-| :-- | :--- | :--------- | :-------------- | :----------------- |
-| 1   | **Thiết kế Simulator** <br> - **Tạo dữ liệu:** Kỹ sư IoT (IoT Engineer) tạo các script Python để sinh ra dữ liệu cảm biến ngẫu nhiên, sát với thực tế. | 06/07/2026 | 07/07/2026 | Tài liệu Python `random` |
-| 2   | **Thiết lập HTTP Client** <br> - **Giao tiếp API:** Triển khai thư viện `requests` để gửi dữ liệu JSON (POST) đến public IP của FastAPI backend. | 08/07/2026 | 08/07/2026 | Tài liệu Python `requests` |
-| 3   | **Mô phỏng đa tòa nhà (Multi-Building)** <br> - **Mở rộng quy mô:** Sử dụng threading (đa luồng) để script có thể mô phỏng đồng thời lưu lượng dữ liệu từ các tòa nhà ở HN, ĐN và HCM. | 09/07/2026 | 10/07/2026 | Tài liệu Python `threading` |
-| 4   | **Xử lý lỗi (Error Handling)** <br> - **Khả năng chịu lỗi mạng:** Thêm logic thử lại (retry) và bắt ngoại lệ (exception handling) cho các trường hợp rớt kết nối mạng. | 11/07/2026 | 11/07/2026 | Tài liệu Kiến trúc Hệ thống |
-| 5   | **Kiểm thử Tích hợp (Integration Test)** <br> - **Xác minh toàn trình:** Kiểm tra và xác nhận dữ liệu từ tất cả các tòa nhà mô phỏng đã xuất hiện thành công trong cơ sở dữ liệu PostgreSQL. | 12/07/2026 | 12/07/2026 | Tài liệu PostgreSQL |
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành |
+| :-- | :--- | :--------- | :-------------- |
+| 1 | **Lab Auto Scaling/ELB:** Thực hành thiết lập auto scaling group và load balancer đơn giản. | 06/07/2026 | 07/07/2026 |
+| 2 | **Giám sát CloudWatch:** Cấu hình metric và alarm để theo dõi CPU, network và trạng thái instance. | 07/07/2026 | 07/07/2026 |
+| 3 | **Lab deploy thực tế:** Triển khai ứng dụng demo lên EC2 và kiểm tra truy cập. | 08/07/2026 | 09/07/2026 |
+| 4 | **Cleanup resource:** Dừng/terminate EC2, xóa load balancer, xóa bucket/S3 và snapshot thừa. | 09/07/2026 | 09/07/2026 |
+| 5 | **Đánh giá chi phí:** Kiểm tra lại các resource đã dùng, xác định nguồn chi phí và tối ưu hóa. | 10/07/2026 | 10/07/2026 |
 
-### Thành tựu Tuần 4:
+### Kết quả Tuần 4:
 
-- **Mô phỏng IoT thành công:** Các script Python hoạt động ổn định trong việc tạo và gửi dữ liệu viễn trắc về backend EC2.
-- **Khả năng mở rộng:** Đã mô phỏng thành công các luồng dữ liệu đồng thời từ nhiều vị trí tòa nhà (HN, ĐN, HCM) bằng kỹ thuật đa luồng.
-- **Độ tin cậy của hệ thống:** Cải thiện tính ổn định của bộ mô phỏng bằng cách triển khai cơ chế bắt lỗi và thử lại khi rớt mạng.
-- **Luồng dữ liệu được xác minh:** Xác nhận tích hợp thành công, dữ liệu cảm biến mô phỏng được lưu trữ chính xác vào cơ sở dữ liệu PostgreSQL.
+- Hoàn thành lab nâng cao với các resource AWS đa dạng.
+- Đã luyện tập cleanup tài nguyên sau mỗi bài lab.
+- Thiết lập giám sát cơ bản và đánh giá chi phí để tránh lãng phí.
+
+---
+
+👉 **Kết luận:** Tuần 4 giúp củng cố kỹ năng quản lý resource AWS, làm quen với các bài lab phức tạp và thực hành dọn dẹp để giữ môi trường sạch và tiết kiệm.

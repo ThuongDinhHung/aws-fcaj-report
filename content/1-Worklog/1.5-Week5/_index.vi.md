@@ -6,25 +6,29 @@ chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-### Mục tiêu tuần 5:
+### Mục tiêu Tuần 5:
 
-- Cho phép backend nhận các lệnh điều khiển (commands) từ giao diện Dashboard.
-- Xây dựng cơ chế để các thiết bị IoT lấy về và thực thi các lệnh đang chờ xử lý.
-- Thiết lập giao tiếp hai chiều hoàn chỉnh giữa Python Simulator và kiến trúc Cloud.
+- Tập trung vào tối ưu chi phí, backup và dọn dẹp môi trường AWS.
+- Hoàn thiện quy trình deploy, giám sát và tài liệu bài học.
+- Củng cố kỹ năng quản lý tài nguyên sau khi đã làm quen với lab.
 
-### Công việc thực hiện trong tuần này:
+### Các công việc thực hiện trong tuần:
 
-| Day | Task | Start Date | Completion Date | Reference Material |
-| :-- | :--- | :--------- | :-------------- | :----------------- |
-| 1   | **POST /command:** Tạo API endpoint để Dashboard gửi lệnh điều khiển (VD: Bật/Tắt quạt, Mở rèm). | 13/07/2026 | 14/07/2026 | Tài liệu FastAPI |
-| 2   | **Command Queue:** Triển khai logic trong PostgreSQL để xếp hàng (queue) các lệnh chờ xử lý cho các thiết bị cụ thể. | 15/07/2026 | 15/07/2026 | Tài liệu PostgreSQL |
-| 3   | **Device Polling:** Cập nhật Python Simulator để định kỳ lấy (GET) các lệnh chờ xử lý và xác nhận đã thực thi. | 16/07/2026 | 17/07/2026 | Tài liệu Python Requests |
-| 4   | **Command Logging:** Đảm bảo tất cả các lệnh đã thực thi được ghi log trong CloudWatch để phục vụ kiểm toán (audit trails). | 18/07/2026 | 19/07/2026 | Tài liệu AWS CloudWatch |
-| 5   | **System Review:** Đội ngũ đồng bộ (team sync) để đảm bảo backend hoạt động ổn định trước khi tích hợp với frontend. | 18/07/2026 | 19/07/2026 | Tài liệu Kiến trúc Hệ thống |
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành |
+| :-- | :--- | :--------- | :-------------- |
+| 1 | **Phân tích chi phí:** Xem lại AWS Billing, xác định resource tiêu tốn chi phí và điều chỉnh. | 13/07/2026 | 13/07/2026 |
+| 2 | **Backup nâng cao:** Thiết lập snapshot tự động cho EC2/RDS và lifecycle cho S3. | 14/07/2026 | 15/07/2026 |
+| 3 | **Tối ưu storage:** Di chuyển dữ liệu ít dùng sang storage cấp thấp hơn và xóa các file dư thừa. | 15/07/2026 | 15/07/2026 |
+| 4 | **Cleanup toàn bộ:** Dọn dẹp các resource thừa, xóa service thử nghiệm không dùng và kiểm tra lại budget. | 16/07/2026 | 16/07/2026 |
+| 5 | **Tổng kết báo cáo:** Viết lại nhật ký, rút kinh nghiệm, ghi nhận các bài lab và hướng tiếp theo. | 17/07/2026 | 17/07/2026 |
 
-### Thành tựu Tuần 5:
+### Kết quả Tuần 5:
 
-- **Giao tiếp hai chiều:** Thiết lập thành công giao tiếp hai chiều hoàn chỉnh giữa hệ thống Simulator và Cloud.
-- **Command Endpoints:** Tạo và tích hợp thành công các API endpoint cho phép điều khiển thiết bị từ xa (Quạt, Rèm).
-- **Cơ chế Hàng đợi (Queue):** Thiết kế logic xếp hàng đáng tin cậy trên PostgreSQL để quản lý các lệnh IoT chờ xử lý.
-- **Ghi log kiểm toán:** Tích hợp CloudWatch để duy trì dấu vết kiểm toán (audit trails) cho tất cả các lệnh đã thực thi.
+- Đã tối ưu chi phí và xác định các nhân tố gây ra chi phí tăng.
+- Thiết lập backup tự động, snapshot và lifecycle policy.
+- Dọn dẹp môi trường AWS để tránh chi phí không cần thiết.
+- Hoàn thiện báo cáo thực hành và bài học từ tuần 1-5.
+
+---
+
+👉 **Kết luận:** Tuần 5 là kết thúc vòng thực hành AWS ban đầu, với trọng tâm tối ưu chi phí, backup và cleanup để giữ môi trường sạch, an toàn và hiệu quả.

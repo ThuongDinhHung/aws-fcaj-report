@@ -1,5 +1,5 @@
 ---
-title: "Các Blog Đã Dịch"
+title: "Các bài blogs đã đăng"
 date: "2025-09-09"
 weight: 3
 chapter: false

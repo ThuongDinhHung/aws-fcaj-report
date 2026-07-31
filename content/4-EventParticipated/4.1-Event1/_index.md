@@ -1,93 +1,88 @@
 ---
 title: "Event 1"
-date: "2025-09-09"
+date: "2026-06-27"
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-# Report on “First Cloud Journey Community Day”
+# Summary Report: “FCAJ Community Day - June 2026”
 
-### Purpose of the Event
+### Event Objectives
 
-- Share practical career journeys, moving from basic IT roles to Cloud and DevOps engineering.
-- Explore the implementation of GraphRAG applications using Amazon Bedrock and Amazon Neptune.
-- Understand the golden rules of effective teamwork and collaboration tools.
-- Learn how to build multiplayer game architectures in the cloud connecting Godot clients with AWS WebSockets.
-- Discover how to combine AWS WAF with Machine Learning for Network Intrusion Detection Systems (NIDS).
-- Introduce Docker as a containerization technology and compare it with traditional virtualization.
+- Share practical experiences about applying AI in Cloud infrastructure operations.
+- Analyze the Single Agent and Multi-Agent architectures in enterprise systems.
+- Introduce Voice AI solutions and their deployment model on AWS.
 
 ### Speakers
 
-- **Tran Trung Vinh** – System Administrator at Central Retail Group
-- **Viet Phat** – AI Major at Swinburne University of Technology
-- **Truong Huy Phuoc** – Presenter on Teamwork
-- **Nguyen Quoc Bao** – Presenter on Multiplayer in the Cloud
-- **Le Hoang Gia Dai** – Final-year student at HUTECH University / AWS G3
-- **Bao Huynh** – Junior Cloud Native Developer at Endava Vietnam / Founder of ITea Lab
+- **Steve Tran** – Founder, Cloud Thinker
+- **Hieu Nghia** – Renova Cloud / AWS Community
+- **Anh Kiet** – AWS Student Community Group / Rei AI
+- **Anh Trung** – AWS Study Builder / CEO, Rei AI
 
 ### Key Highlights
 
-## Main Content
+1. **Current State of Cloud Infrastructure and Microservices**
+   - Increasing complexity and technical debt as systems scale.
+   - High operational cost, observability tooling, and staffing requirements.
+   - Agentic AI as a solution to support engineers in incident handling, reduce manual work, and keep humans in the loop in production environments.
 
-1. **From IT Helpdesk to Senior Sysadmin & Cloud/DevOps**
-   - The transition to Cloud requires adopting a new mindset involving AWS, elastic scaling, and managed services, replacing manual on-premise configurations.
-   - Infrastructure as Code (IaC) using Terraform allows for repeatable deployments and version control of infrastructure.
-   - A modern DevOps culture involves CI/CD pipelines, Docker, automation, and close collaboration with development teams.
+2. **Cloud Agentic Platform (Cloud Thinker)**
+   - **Incident Investigation**: Reading logs and analyzing incidents in minutes instead of hours.
+   - **Code and Infrastructure Review**: Automating QC and review before deployment, reducing bottlenecks in the SDLC.
+   - **FinOps**: Using AI specialized in AWS and finance to automate cost optimization.
 
-2. **Building GraphRAG Applications**
-   - Traditional RAG augments LLMs with external knowledge, but GraphRAG adds relationship awareness and multi-hop reasoning through graph traversal.
-   - **Fully Managed Route:** Uses Amazon Bedrock Knowledge Bases for chunking, entity extraction, and embeddings, paired with Amazon Neptune Analytics for graph storage.
-   - **Custom Route:** Utilizes LlamaIndex for the processing pipeline and Amazon Neptune to store the Knowledge Graph and execute Cypher queries.
+3. **Single Agent vs. Multi-Agent Architecture**
+   - Single Agent: Suitable for simple tasks, but prone to context window overflow in complex workflows.
+   - Multi-Agent: Better for cost and performance by using smaller models for simple tasks and larger models for reasoning; also supports RBAC on infrastructure.
 
-3. **The Art of Effective Teamwork**
-   - The efficiency of teamwork is driven by 4 Golden Rules: Clear & Shared Goals, Right Person in the Right Place, Open Communication & Active Listening, and Personal Accountability.
-   - Recommended digital tools for team management and communication include Trello, ClickUp, Google Workspace, Slack, and Discord.
+4. **Voice AI Architecture and Execution on AWS**
+   - Two main Voice AI architectures: End-to-End and a three-step pipeline.
+   - **Demo deployment**: A product advisory assistant using AWS Bedrock Agent Core combined with Bedrock Knowledge Base (RAG).
 
-4. **Multiplayer in the Cloud (Godot + AWS)**
-   - Turn-based or lobby games can be efficiently built using WebSockets, which provide real-time, full-duplex, and reliable communication.
-   - The AWS Architecture integrates API Gateway WebSockets, AWS Lambda (Node.js) for game logic, and DynamoDB for storing connection states and player choices.
-   - Challenges include stale connections (GoneException) and DynamoDB scan costs; AWS GameLift is recommended for continuous synchronization and authoritative game states in memory.
+### Key Takeaways
 
-5. **Machine Learning-based NIDS on AWS**
-   - Traditional AWS WAF relies on predefined rules, which struggle against novel, zero-day, or hybrid attack techniques.
-   - A Machine Learning model trained on the CSE-CIC-IDS2018 dataset can detect unprecedented anomalous behaviors proactively.
-   - The system architecture integrates AWS WAF, Amazon EC2, Application Load Balancer, and ML models like LightGBM and Random Forest to achieve high accuracy.
-
-6. **Docker and Containerization**
-   - Containerization packages an application with all its dependencies so it runs consistently across any environment (physical, virtual, or cloud).
-   - Unlike Virtual Machines that are heavyweight, require their own OS, and take minutes to boot, Docker containers share the host OS, boot in milliseconds, and use fewer resources.
-   - Docker uses layers from Dockerfiles; unchanged layers are reused from cache during builds to speed up the process.
-
-### Key Learnings
-
-- **Design & Operational Mindset**
-  - Never test in production—protect availability, trust, and your team's time.
-  - Automate repetitive tasks to save time and document configurations and runbooks clearly.
-  - A real portfolio and hands-on experience matter far more than just holding certifications.
+- **Design and Operational Mindset**
+  - AI used in production must go through strict approval layers to avoid data or schema errors.
+  - Agent development must be tied to real business processes rather than theoretical models.
 
 - **Technical Architecture**
-  - When building serverless multiplayer games, be aware that AWS Lambda is stateless, meaning game state must be stored and retrieved from DynamoDB on every request.
-  - Signature-based protection alone is insufficient for modern security; ML-based NIDS effectively complements traditional firewalls like AWS WAF.
-  - Utilizing containerization (Docker) is ideal for CI/CD pipelines, microservices, and modernizing legacy applications.
+  - Multi-Agent should be used to control context window size, reduce latency, and apply RBAC.
+  - Combining RAG (Knowledge Base) with Bedrock Agent helps reduce hallucinations in Voice AI.
 
-- **Data & AI Strategy**
-  - In Machine Learning, data quality is critical; handling class imbalance is necessary to improve the detection of minority attack classes.
-  - GraphRAG approaches overcome standard LLM limitations by providing explicit relationship storage through nodes and edges.
+- **Data and AI Strategy**
+  - The increase in coding speed driven by AI can create bottlenecks in Quality Control if review and testing are not automated.
 
-### Application to Work
+### Applying to Work
 
-- **In infrastructure & operations**:
-  - Adopt Infrastructure as Code (Terraform) to define virtual infrastructure and databases instead of doing manual configurations.
-  - Implement system monitoring before incidents happen and maintain an operational mindset focused on preventive care.
+- **Applying Multi-Agent**: Clearly divide tasks among specialized agents to optimize tokens and cost.
+- **Automating CI/CD Review**: Deploy AI agents to scan for security and infrastructure issues before code merge.
+- **Testing Voice RAG**: Implement STT, Bedrock Agent, and TTS pipelines for enterprise data lookup scenarios.
 
-- **In software development & AI**:
-  - Package applications using Docker to eliminate "it works on my machine" compatibility issues.
-  - Experiment with Amazon Bedrock and Neptune to extract entities and build Knowledge Graphs for more accurate LLM responses.
+### Event Experience
 
-- **In teamwork**:
-  - Apply the "Right Person, Right Place" rule and leverage tools like ClickUp or Slack to streamline project tracking and communication.
+I felt that the workshop “FCAJ Community Day - June 2026” was a very meaningful experience, not only giving me deeper insight into professional workflows but also providing many useful ideas that can be applied in real work.
+
+#### Learning from highly experienced speakers
+- Listening to inspiring stories about Steve Tran’s career path and his entrepreneurial journey with Cloud Thinker.
+- Gaining practical direction about IT recruitment trends in the AI era.
+
+#### Practical technical experience
+- Understanding the trade-offs between Single Agent and Multi-Agent architectures in real-world problems.
+- Gaining a better grasp of the design mindset behind building AI systems that operate safely in production environments.
+
+#### Applying modern tools
+- Getting access to specialized Agentic AI platforms for Cloud, including Incident Management, FinOps, and Pen-testing.
+- Learning about advanced Voice AI development tools on AWS infrastructure, such as AWS Bedrock and Knowledge Base.
+
+#### Networking and exchanging ideas
+- Expanding opportunities to connect with speakers and the community of students and technology professionals, especially through LinkedIn.
+
+#### Lessons learned
+- Starting to take action immediately is more important than spending too much time thinking about ideas.
+- Learning how to integrate AI tools into daily work to improve efficiency instead of worrying about being replaced.
 
 #### Event Photos
 
-<img src="/images/4-EventParticipated/image_1.jpg" alt="Event 1" width="600"/>
+<img src="/images/4-EventParticipated/event_1.png" alt="Event 1" width="600"/>

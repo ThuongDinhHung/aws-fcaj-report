@@ -8,25 +8,26 @@ pre: " <b> 1.3. </b> "
 
 ### Week 3 Objectives:
 
-- Build and test the telemetry ingestion API endpoints for the Enterprise IoT Cloud Dashboard.
-- Design and implement RESTful API endpoints for telemetry data ingestion using FastAPI.
-- Establish robust data validation mechanisms using Pydantic to reject malformed data payloads.
-- Enable historical data retrieval with pagination.
-- Ensure API reliability through comprehensive Postman testing and CloudWatch monitoring.
+- Deploy a real website on AWS using S3 or EC2.
+- Set up basic backups for data and website content.
+- Practice AWS concepts related to hosting, DNS, and cost control.
 
-### Tasks to be carried out this week:
+### Tasks for the week:
 
-| Day | Task | Start Date | Completion Date | Reference Material |
-| :-- | :--- | :--------- | :-------------- | :----------------- |
-| 1   | **POST /telemetry:** Develop endpoint to receive temperature, humidity, light, and device status. | 29/06/2026 | 30/06/2026 | Backend API Docs |
-| 2   | **Data Validation:** Implement Pydantic validators to reject malformed data payloads. | 01/07/2026 | 01/07/2026 | FastAPI & Pydantic Docs |
-| 3   | **GET /telemetry:** Develop endpoints to retrieve latest status and historical data with pagination. | 02/07/2026 | 03/07/2026 | Backend API Docs |
-| 4   | **Postman Testing:** Write and execute comprehensive Postman test suites for the API. | 04/07/2026 | 04/07/2026 | Postman Test Suite |
-| 5   | **CloudWatch Logs:** Cloud Engineer integrates AWS CloudWatch to monitor API error rates. | 05/07/2026 | 05/07/2026 | AWS CloudWatch Docs |
+| Day | Task | Start Date | Completion Date |
+| :-- | :--- | :--------- | :-------------- |
+| 1 | **Design demo website:** Prepare content and a simple website structure. | 29/06/2026 | 30/06/2026 |
+| 2 | **Deploy hosting:** Host the website on S3 static website or EC2 + Apache/Nginx. | 30/06/2026 | 30/06/2026 |
+| 3 | **Configure DNS:** Set up Route 53 or CNAME/A records for a test domain. | 01/07/2026 | 01/07/2026 |
+| 4 | **Set up backup:** Enable S3 versioning, create RDS/EC2 snapshots, and test restore. | 02/07/2026 | 02/07/2026 |
+| 5 | **Optimize cost:** Review hosting costs, remove unused resources, and configure billing alerts. | 03/07/2026 | 03/07/2026 |
 
-### Week 3 Achievements:
+### Week 3 Results:
 
-- **API Development:** Backend successfully receives and validates JSON data.
-- **Database Integration:** Validated JSON data is accurately stored in the PostgreSQL database.
-- **Data Validation:** Implemented strict Pydantic schemas, successfully filtering out malformed IoT payloads.
-- **Testing & Monitoring:** Completed API test suites in Postman and integrated AWS CloudWatch for real-time error rate tracking.
+- Real website was deployed and accessible.
+- Backup mechanisms, snapshots, and versioning were implemented.
+- DNS configuration and cost control practices were exercised.
+
+---
+
+👉 **Conclusion:** Week 3 focused on deploying the website to AWS, protecting data with backups, and standardizing cost management procedures.

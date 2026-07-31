@@ -1,6 +1,6 @@
 ---
 title: "Sự kiện 3"
-date: "2026-07-28"
+date: "2026-07-11"
 weight: 3
 chapter: false
 pre: " <b> 4.3. </b> "
@@ -14,15 +14,13 @@ pre: " <b> 4.3. </b> "
 - Tìm hiểu lộ trình chiến lược và các kỹ thuật thực tế để chinh phục kỳ thi chứng chỉ AWS Certified Cloud Practitioner (CLF-C02).
 - Hiểu về Thỏa thuận Mức Dịch vụ (SLA) và cách chuyển đổi từ giám sát cơ sở hạ tầng cơ bản sang giám sát lấy người dùng làm trung tâm (user-centric monitoring).
 
-### Diễn giả
+### Danh Sách Diễn Giả
 
 - **Thịnh Nguyễn** – Kỹ sư DevOps / DevSecOps / Cloud tại Styl Solutions.
 - **Ngô Lê Tấn Huy** – Diễn giả về Chiến lược thi AWS Cloud Practitioner.
 - **Nguyễn Huỳnh Sơn** – Kỹ sư Hỗ trợ Cơ sở hạ tầng tại Endava, Thành viên nhóm AWS Student Builder HUFLIT.
 
-### Những Điểm Nổi Bật
-
-## Nội dung chính
+### Nội Dung Nổi Bật
 
 1. **Bảo mật Ứng dụng Web với AWS Security Agent**
    - Kiểm thử xâm nhập (pentest) thủ công truyền thống thường tốn thời gian, đắt đỏ ($5k–$20k mỗi lần) và thiếu tính nhất quán.
@@ -73,4 +71,4 @@ pre: " <b> 4.3. </b> "
 
 #### Hình ảnh Sự kiện
 
-<img src="/images/4-EventParticipated/image_3.jpg" alt="Event 3" width="600"/>
+<img src="/images/4-EventParticipated/event_3.jpg" alt="Event 3" width="600"/>

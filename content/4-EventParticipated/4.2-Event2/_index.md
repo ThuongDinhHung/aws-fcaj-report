@@ -1,79 +1,83 @@
 ---
 title: "Event 2"
-date: "2026-07-28"
+date: "2026-04-07"
 weight: 2
 chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-# Report on “First Cloud AI Journey Meetup: Career, DevOps, and MNC Culture”
+# Report on "Enterpirse Clould Architectures and Industry Application featuring Clould Kinetics & Renova Clould"
 
-### Purpose of the Event
+### Event Objectives
 
-- Understand the learning roadmap from a curious student to an AWS Partner.
-- Discover the reality of a DevOps Engineer's role, breaking down common myths versus actual responsibilities.
-- Explore the practical workflow of a Data Analytics Engineer and the standard recruitment process at Multinational Corporations (MNCs).
-- Learn the career development mindset and the philosophy required to build and operate tech products at a global standard.
+- Connect students with the real business environment at AWS Vietnam.
+- Provide a full picture of the Cloud market, AI trends, and recruitment standards.
+- Guide career development through the AWS First Cloud AI Journey community.
 
 ### Speakers
 
-- **Danh Hoàng Hiếu Nghị** – AI Engineer, AWS Community Builder, and AWS Student Builder Group Leader.
-- **Trong H. Truong** – DevOps Engineer at Endava Vietnam.
-- **Dat Pham** – Data Analytics Engineer.
-- **Cường Nguyễn** – Process Engineer.
+- **Nguyen Tran Minh Duy** – Industry Liaison Officer, Swinburne Vietnam.
+- **Nguyen Gia Hung** – Head of Solution Architect, AWS Vietnam / Founder, AWS First Cloud AI Journey.
 
 ### Key Highlights
 
-## Main Content
+1. **Market Reality and Recruitment Standards**
+   - Intern and fresher positions now require hands-on knowledge (K8s, Cloud Native) and the ability to contribute immediately.
+   - Resumes are automatically screened based on certifications, public side projects, documentation, and technical blogs.
+   - **Hidden Job Market**: About 90% of hiring opportunities come from internal referrals and connections through the community.
 
-1. **From First Cloud AI Journey to AWS Partner**
-   - The career journey consists of 8 defined steps: Student Curiosity, First Cloud Journey, Workshop & Community, Hands-on Labs, School Projects, Portfolio, AWS Partner, and Share Back.
-   - Participating in communities like the AWS Student Builder Group and AWS Community Builder Program provides a strong environment to learn from others and build practical skills.
+2. **The Cloud Market Landscape in Vietnam**
+   - AWS revenue has grown nearly 20 times in 6 years; the on-premises market is shrinking, and the trend is shifting toward Cloud First.
+   - The six main industry groups consuming Cloud are Banking/Fintech, Retail/E-commerce, Media, Telecom, Logistics, and Public Sector.
 
-2. **The Reality of DevOps Engineering**
-   - There is a significantly high hiring demand for roles such as AI/ML, Data, Cloud, Security, and DevOps Engineers in the Vietnam market.
-   - While people often think DevOps is simply about writing CI/CD pipelines or being the "Docker/Kubernetes person," the real scope heavily depends on company size, project size, team structure, and cloud maturity.
-   - Actual daily DevOps work includes 24/7 on-call rotation, incident handling, postmortem reviews, troubleshooting, access support, and cloud cost investigation.
-   - Before mastering complex tools, engineers must learn fundamentals: Linux, Networking basics, Programming (Python, Golang), Git, CI/CD, and Containers.
+3. **Shift in the Talent Model**
+   - Companies are narrowing junior hiring and replacing the middle layer with AI agents, while focusing more on senior hiring.
+   - The development formula is: Success = Capability x Visibility x Consistency.
 
-3. **Data Analytics in Multinational Corporations (MNCs)**
-   - A Data Analytics Engineer's work varies by domain; for example, building dashboards to track Gross Merchandise Value (GMV), Fulfillment, and Last Mile Costs at Kamereo, or optimizing production costs at Colgate-Palmolive.
-   - Essential skills for the role go beyond technical ability to include Critical Thinking, Communication, Storytelling with data, and Problem-Solving.
-   - The standard MNC recruitment process includes ATS resume screening, capability tests (logic/algorithm), technical interviews using the STAR model, and a final cultural fit assessment with Leadership.
-
-4. **Career Development Mindset & Corporate Culture**
-   - MNC cultures highly value a "No-Blame Post-Mortem" approach, focusing on finding system root causes instead of blaming individuals, alongside fostering a "Caring & Inclusive" environment.
-   - Career progression follows a 5-stage model: Follower (executing tasks), Learner (active learning), Problem Solver (proposing solutions), System Thinker (optimizing the big picture), and Super Star (guiding vision and developing others).
-   - The session highlighted the "Đúng Việc" (Doing the right thing) philosophy encompassing three pillars: Human (Fulfillment), Professional (Purpose & Meaningful), and Citizen (Community & Legacy).
-
-### Key Learnings
+### Key Takeaways
 
 - **Design & Operational Mindset**
-  - Focus on fundamentals because tools change, but core principles like Linux and Networking stay constant.
-  - Career growth should be measured by advancing through capability stages (from Follower to System Thinker) rather than just chasing specific job titles.
+  - **Domain-centric**: Side projects must be tied to real business problems in specific industries such as Banking or Retail.
+  - **Adaptability**: Stay proactive in adapting to the rapid development of AI and keep an open mindset.
 
 - **Technical Architecture**
-  - DevOps engineers must think in systems, not just tasks, working to automate boring, repeatable work while making environments clear for the team.
-  - Data professionals need to go beyond raw numbers to analyze trends, discover root causes, and tell meaningful stories that drive business operations.
+  - **Production Readiness**: Build Cloud Native architecture standards, master Kubernetes (K8s), and understand core AWS services early, even before graduation.
+  - **Side Project Quality**: Every personal project should have public source code, detailed documentation, and a technical blog to demonstrate design thinking and process quality.
 
 - **Data & AI Strategy**
-  - Building a real portfolio through practical, hands-on labs and school projects matters far more than simply collecting certifications.
-  - Embracing a "No-Blame Post-Mortem" culture is essential for building resilient engineering systems and high-performing teams.
+  - Apply AI to the SDLC by learning how to interact with and collaborate with AI agents to improve personal productivity and meet the strict standards of companies.
 
-### Application to Work
+### Applying to Work
 
-- **In infrastructure & operations**:
-  - Ensure you understand the "why" before the "how" when deploying infrastructure, and learn to correctly identify the real owner of a problem during incident handling.
-  - Apply system thinking to look at the broader picture, anticipating operational risks and optimizing the system long-term instead of just fixing minor bugs.
+- Build a standardized profile for AI scanning by creating a personal technical blog, standardizing GitHub profiles, and completing at least 5 side projects that solve real-world problems.
+- Actively build a network by participating in regular community activities such as AWS First Cloud AI Journey and IT Lab to increase visibility and discover referral opportunities.
+- Prepare capabilities equivalent to 2–3 years of practical experience rather than relying only on academic degrees.
 
-- **In software development & AI**:
-  - Utilize data analytics not just to report metrics, but to find the root causes of business fluctuations and propose actionable solutions.
-  - Leverage AI to enhance technical skills, but do not use it as a substitute for critical thinking and fundamental understanding.
+### Event Experience
+- The program provided me with a practical, candid perspective and a wealth of professional data, helping me better understand the Cloud market, DevOps, and current recruitment trends.
+- I found this a very valuable sharing session because it went beyond theory and directly related to the career development path of students and young engineers.
 
-- **In teamwork**:
-  - Participate actively in tech communities to learn from others and eventually "Share Back" to help build the next generation of engineers.
-  - Adopt the standard of "Làm đúng chuẩn" (Doing it to standard), pushing beyond merely making things work to meeting rigorous global requirements like ISO 27001 or GDPR.
+#### Learning from Highly Expertised Speakers
+- Gained strategic direction and real-world market data from the speakers.
+- Gained a clearer understanding of the connection between school education and the stringent recruitment standards of businesses.
+- Realized that career development relies not only on technical knowledge but also on the right mindset and continuous adaptability.
+
+#### Practical Technical Experience
+- Acquired a specific checklist to successfully navigate automated resume screening and professional interviews.
+- Gaining a better understanding of key industrial sectors applying Cloud technology in Vietnam.
+- Seeing the reality of the DevOps profession and the role of data in the modern work environment.
+
+#### Applying Modern Tools
+- Understanding how AI Agents can support the replacement of some intermediary tasks and optimize the SDLC process.
+- Realizing that new technologies are only truly valuable when combined with systems thinking and a scientific approach to work.
+
+#### Networking and Exchange
+- The workshop provided an opportunity for me to learn from and gain experience with experts, as well as acquire more knowledge about the Cloud and AI job market.
+
+#### Lessons Learned
+- Degrees and certifications are necessary, but practical problem-solving skills, quality side projects, and perseverance are still essential to make a difference.
+- Continuous learning, building a solid foundation, and proactively adapting to change are crucial factors in career development.
 
 #### Event Photos
 
-<img src="/images/4-EventParticipated/image_2.jpg" alt="Event 2" width="600"/>
+<img src="/images/4-EventParticipated/event_2.png" alt="Event 2" width="600"/>

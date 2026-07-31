@@ -8,25 +8,26 @@ pre: " <b> 1.1. </b> "
 
 ### Week 1 Objectives:
 
-- Set up the AWS environment.
-- Define the core architecture. 
-- Establish IAM security protocols.
+- Create an AWS account and sign in to AWS Management Console.
+- Set up IAM security, Multi-Factor Authentication (MFA), and AWS Budget.
+- Get familiar with core concepts: Region, Availability Zone, VPC, EC2, S3, RDS.
 
-### Tasks to be carried out this week:
+### Tasks for the week:
 
 | Day | Task | Start Date | Completion Date |
 | :-- | :--- | :--------- | :-------------- |
-| 1 | **Architecture Review:** Finalize 5-layer architecture diagram and assign strict roles to team members. | 15/06/2026 | 15/06/2026 |
-| 2 | **AWS IAM Setup:** Cloud Engineer sets up IAM users, groups, policies, and enforces MFA for all accounts. | 16/06/2026 | 16/06/2026 |
-| 3 | **VPC & Networking:** Design VPC, public/private subnets, Internet Gateway, and Route Tables. | 17/06/2026 | 17/06/2026 |
-| 4 | **EC2 Provisioning:** Launch Ubuntu EC2 instance for FastAPI backend, attach Elastic IP, configure Security Groups (HTTP/SSH). | 18/06/2026 | 19/06/2026 |
-| 5 | **Repo Setup:** Initialize Git repository, define branching strategies (Agile/Scrum standards). | 20/06/2026 | 21/06/2026 |
+| 1 | **Create AWS account:** Register, activate MFA, and verify billing information. | 15/06/2026 | 15/06/2026 |
+| 2 | **Set up budget:** Configure AWS Budget, cost alerts, and Cost Explorer. | 15/06/2026 | 16/06/2026 |
+| 3 | **Explore AWS Console:** Review basic services, choose region, create IAM users and groups. | 16/06/2026 | 17/06/2026 |
+| 4 | **Create sample VPC:** Set up a VPC, public/private subnets, and basic Security Group rules. | 18/06/2026 | 18/06/2026 |
+| 5 | **Practice resources:** Create an S3 bucket, launch a small EC2 instance, and upload a demo file. | 19/06/2026 | 20/06/2026 |
 
-### Week 1 Achievements:
+### Week 1 Results:
 
-- Successfully provisioned foundational AWS resources.
-- Defined team workflows.
+- Completed AWS account registration and security setup.
+- Configured budget and initial cost alerts.
+- Familiarized with and deployed basic AWS resources.
 
 ---
 
-👉 **Outcome:** After Week 1, the core cloud infrastructure and system architecture are established, setting the foundation for database design and backend initialization in Week 2.
+👉 **Conclusion:** Week 1 established the foundation for AWS onboarding, account setup, and cost management, preparing for resource practice labs in the following weeks.

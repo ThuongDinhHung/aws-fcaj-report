@@ -6,27 +6,28 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-### Mục tiêu tuần 1:
+### Mục tiêu Tuần 1:
 
-- Thiết lập môi trường AWS.
-- Xác định kiến trúc cốt lõi của hệ thống.
-- Thiết lập các giao thức bảo mật IAM.
+- Tạo tài khoản AWS, đăng nhập AWS Management Console.
+- Thiết lập bảo mật IAM, Multi-Factor Authentication (MFA) và ngân sách (AWS Budget).
+- Làm quen với các khái niệm cơ bản: Region, Availability Zone, VPC, EC2, S3, RDS.
 
-### Công việc thực hiện trong tuần này:
+### Các công việc thực hiện trong tuần:
 
-| Day | Task | Start Date | Completion Date |
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành |
 | :-- | :--- | :--------- | :-------------- |
-| 1 | **Đánh giá Kiến trúc (Architecture Review):** Chốt sơ đồ kiến trúc 5 tầng và phân công vai trò nghiêm ngặt cho các thành viên trong nhóm. | 15/06/2026 | 15/06/2026 |
-| 2 | **Thiết lập AWS IAM:** Kỹ sư Cloud thiết lập IAM users, groups, policies và bắt buộc áp dụng MFA cho tất cả các tài khoản. | 16/06/2026 | 16/06/2026 |
-| 3 | **VPC & Networking:** Thiết kế VPC, các subnet public/private, Internet Gateway và Route Tables. | 17/06/2026 | 17/06/2026 |
-| 4 | **Cấp phát EC2 (EC2 Provisioning):** Khởi chạy máy chủ Ubuntu EC2 cho FastAPI backend, gắn Elastic IP, cấu hình Security Groups (HTTP/SSH). | 18/06/2026 | 19/06/2026 |
-| 5 | **Thiết lập Repo:** Khởi tạo kho lưu trữ Git, xác định chiến lược phân nhánh (theo tiêu chuẩn Agile/Scrum). | 20/06/2026 | 21/06/2026 |
+| 1 | **Tạo tài khoản AWS:** Đăng ký, kích hoạt xác thực đa yếu tố và xác nhận thông tin thanh toán. | 15/06/2026 | 15/06/2026 |
+| 2 | **Thiết lập ngân sách:** Cấu hình AWS Budget, cảnh báo chi phí và Cost Explorer. | 15/06/2026 | 16/06/2026 |
+| 3 | **Làm quen AWS Console:** Khám phá các service cơ bản, định nghĩa region, tạo IAM user và nhóm. | 16/06/2026 | 17/06/2026 |
+| 4 | **Tạo VPC mẫu:** Thiết lập VPC, subnet public/private và cấu hình Security Group cơ bản. | 18/06/2026 | 18/06/2026 |
+| 5 | **Thực hành tài nguyên:** Tạo S3 bucket, khởi chạy EC2 nhỏ và thử upload file demo. | 19/06/2026 | 20/06/2026 |
 
-### Thành tựu Tuần 1:
+### Kết quả Tuần 1:
 
-- Đã cấp phát thành công các tài nguyên AWS nền tảng.
-- Xác định rõ ràng quy trình làm việc (workflows) của nhóm.
+- Hoàn thành đăng ký AWS và bảo mật tài khoản.
+- Thiết lập ngân sách và cảnh báo chi phí ban đầu.
+- Làm quen và triển khai thử nghiệm các tài nguyên AWS cơ bản.
 
 ---
 
-👉 **Kết quả:** Sau Tuần 1, hạ tầng điện toán đám mây cốt lõi và kiến trúc hệ thống đã được thiết lập, tạo nền tảng vững chắc để tiến hành thiết kế cơ sở dữ liệu và khởi tạo backend trong Tuần 2.
+👉 **Kết luận:** Tuần 1 đã tạo nền tảng cho việc làm quen với AWS, thiết lập tài khoản và quản lý chi phí, sẵn sàng cho các bài lab thực hành tài nguyên trong các tuần tiếp theo.

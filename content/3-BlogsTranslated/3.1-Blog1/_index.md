@@ -8,9 +8,7 @@ pre: " <b> 3.1. </b> "
 
 # **How PostNL processes billions of IoT events with Amazon Managed Service for Apache Flink**
 
-_by Çağrı Çakır, Ozge Kavalci, Amit Singh, and Lorenzo Nicora on 15 JUL 2024 in [Amazon Managed Service for Apache Flink](https://aws.amazon.com/vi/blogs/big-data/category/analytics/amazon-managed-service-for-apache-flink/), [Analytics](https://aws.amazon.com/vi/blogs/big-data/category/analytics/), [Customer Solutions](https://aws.amazon.com/vi/blogs/big-data/category/post-types/customer-solutions/), [Internet of Things](https://aws.amazon.com/vi/blogs/big-data/category/internet-of-things/), [Kinesis Data Analytics](https://aws.amazon.com/vi/blogs/big-data/category/analytics/amazon-kinesis/kinesis-data-analytics/)_
-
-**This post is co-written with Çağrı Çakır and Özge Kavalcı from PostNL.**
+_This blog was inspired by Çağrı Çakır, Ozge Kavalci, Amit Singh, and Lorenzo Nicora on 15 JUL 2024 in [Amazon Managed Service for Apache Flink](https://aws.amazon.com/vi/blogs/big-data/category/analytics/amazon-managed-service-for-apache-flink/), [Analytics](https://aws.amazon.com/vi/blogs/big-data/category/analytics/), [Customer Solutions](https://aws.amazon.com/vi/blogs/big-data/category/post-types/customer-solutions/), [Internet of Things](https://aws.amazon.com/vi/blogs/big-data/category/internet-of-things/), [Kinesis Data Analytics](https://aws.amazon.com/vi/blogs/big-data/category/analytics/amazon-kinesis/kinesis-data-analytics/)_
 
 [**PostNL**](https://www.postnl.nl/en/) is the designated universal postal service provider for the Netherlands and has three main business units offering postal delivery, parcel delivery, and logistics solutions for ecommerce and cross-border solutions. With 5,800 retail points, 11,000 mailboxes, and over 900 automated parcel lockers, the company plays an important role in the logistics value chain. It aims to be the delivery organization of choice by making it as easy as possible to send and receive parcels and mail. With almost 34,000 employees, PostNL is at the heart of society. On a typical weekday, the company delivers an average of 1.1 million parcels and 6.9 million letters across Belgium, Netherlands, and Luxemburg.
 
@@ -173,41 +171,3 @@ In the journey of adopting Apache Flink, the PostNL team learned how the powerfu
 With Managed Service for Apache Flink, the team was able to focus on the business value and implementing the required business logic, without worrying about the heavy lifting of setting up and managing an Apache Flink cluster.
 
 To learn more about Managed Service for Apache Flink and choosing the right managed service option and API for your use case, see [**What is Amazon Managed Service for Apache Flink**](https://docs.aws.amazon.com/managed-flink/latest/java/what-is.html). To experience hands-on how to develop, deploy, and operate Apache Flink applications on AWS, see the [**Amazon Managed Service for Apache Flink Workshop**](https://catalog.workshops.aws/managed-flink/en-US).
-
-## **About the authors**
-
-<div style="display:flex; flex-direction:column; gap:1rem;">
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.1-Blog1/image_4.jpg" alt="Çağrı Çakır" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Çağrı Çakır</strong><br/>
-      Çağrı Çakır is a is the Lead Software Engineer for the PostNL IoT platform, where he manages the architecture that processes billions of events each day. As an AWS Certified Solutions Architect Professional, he specializes in designing and implementing event-driven architectures and stream processing solutions at scale. He is passionate about harnessing the power of real-time data, and dedicated to optimizing operational efficiency and innovating scalable systems.
-    </div>
-  </div>
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.1-Blog1/image_5.jpg" alt="Özge Kavalcı" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Özge Kavalcı</strong><br/>
-      Özge Kavalcı works as Senior Solution Engineer for the PostNL IoT platform and loves to build cutting-edge solutions that integrate with the IoT landscape. As an AWS Certified Solutions Architect, she specializes in designing and implementing highly scalable serverless architectures and real-time stream processing solutions that can handle unpredictable workloads. To unlock the full potential of real-time data, she is dedicated to shaping the future of IoT integration.
-    </div>
-  </div>
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.1-Blog1/image_6.jpg" alt="Amit Singh" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Amit Singh</strong><br/>
-      Amit Singh works as a Senior Solutions Architect at AWS with enterprise customers on the value proposition of AWS, and participates in deep architectural discussions to make sure solutions are designed for successful deployment in the cloud. This includes building deep relationships with senior technical individuals to enable them to be cloud advocates. In his free time, he likes to spend time with his family and learn more about everything cloud.
-    </div>
-  </div>
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.1-Blog1/image_7.jpg" alt="Lorenzo Nicora" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Lorenzo Nicora</strong><br/>
-      Lorenzo Nicora works as Senior Streaming Solutions Architect at AWS helping customers across EMEA. He has been building cloud-centered, data-intensive systems for several years, working in the finance industry both through consultancies and for fintech product companies. He has used open-source technologies extensively and contributed to several projects, including Apache Flink.
-    </div>
-  </div>
-  
-</div>

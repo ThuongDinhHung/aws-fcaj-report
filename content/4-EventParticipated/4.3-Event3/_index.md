@@ -1,6 +1,6 @@
 ---
 title: "Event 3"
-date: "2026-07-28"
+date: "2026-07-11"
 weight: 3
 chapter: false
 pre: " <b> 4.3. </b> "
@@ -8,7 +8,7 @@ pre: " <b> 4.3. </b> "
 
 # Report on “First Cloud AI Journey: Application Security, Cloud Practitioner Strategy, and SLA Monitoring”
 
-### Purpose of the Event
+### Event Objectives
 
 - Explore how to secure web applications using autonomous AI agents with AWS Security Agent (Frontier Agent).
 - Learn a strategic roadmap and practical techniques to conquer the AWS Certified Cloud Practitioner (CLF-C02) exam.
@@ -18,11 +18,10 @@ pre: " <b> 4.3. </b> "
 
 - **Thinh Nguyen** – DevOps / DevSecOps / Cloud Engineer at Styl Solutions.
 - **Ngo Le Tan Huy** – Presenter on AWS Cloud Practitioner Exam Strategy.
-- **Nguyễn Huỳnh Sơn** – Infrastructure Support Engineer at Endava, Member of AWS Student Builder Group HUFLIT.
+- **Nguyen Huynh Son** – Infrastructure Support Engineer at Endava, Member of AWS Student Builder Group HUFLIT.
 
 ### Key Highlights
 
-## Main Content
 
 1. **Securing Web Apps with AWS Security Agent**
    - Traditional manual penetration testing is time-consuming, expensive ($5k–$20k per engagement), and inconsistent.
@@ -43,7 +42,7 @@ pre: " <b> 4.3. </b> "
    - **The Monitoring Pyramid:** Expand visibility across Cloud Provider → Infrastructure → Application → Business Metrics → Customer Experience.
    - **Alerting Flow:** Track custom application metrics (e.g., login failure rate) in CloudWatch and send early alerts via Amazon SNS to Slack or email before customers complain.
 
-### Key Learnings
+### Key Takeaways
 
 - **Design & Operational Mindset**
   - "Everything fails all the time, so plan for failure and nothing fails" (Dr. Werner Vogels, CTO of Amazon).
@@ -57,7 +56,7 @@ pre: " <b> 4.3. </b> "
   - Studying for foundational certifications requires understanding core service use cases and eliminating obvious distractor answers rather than memorizing complex configurations.
   - Recognize the limitations of automated security tools, such as authentication blocks (MFA, mTLS) and complex business logic context.
 
-### Application to Work
+### Applying to Work
 
 - **In infrastructure & operations**:
   - Shift from pure infrastructure monitoring to user-centric metric tracking (e.g., login success rate, checkout completion).
@@ -73,4 +72,4 @@ pre: " <b> 4.3. </b> "
 
 #### Event Photos
 
-<img src="/images/4-EventParticipated/image_3.jpg" alt="Event 3" width="600"/>
+<img src="/images/4-EventParticipated/event_3.jpg" alt="Event 3" width="600"/>

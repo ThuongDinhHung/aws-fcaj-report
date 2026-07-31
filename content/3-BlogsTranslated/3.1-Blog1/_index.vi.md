@@ -8,9 +8,8 @@ pre: " <b> 3.1. </b> "
 
 # **Cách PostNL xử lý hàng tỷ sự kiện IoT với Amazon Managed Service cho Apache Flink**
 
-_bởi Çağrı Çakır, Ozge Kavalci, Amit Singh, và Lorenzo Nicora vào ngày 15 THÁNG 7 NĂM 2024 trong [Amazon Managed Service cho Apache Flink](https://aws.amazon.com/vi/blogs/big-data/category/analytics/amazon-managed-service-for-apache-flink/), [Phân tích (Analytics)](https://aws.amazon.com/vi/blogs/big-data/category/analytics/), [Giải pháp Khách hàng](https://aws.amazon.com/vi/blogs/big-data/category/post-types/customer-solutions/), [Internet vạn vật (IoT)](https://aws.amazon.com/vi/blogs/big-data/category/internet-of-things/), [Kinesis Data Analytics](https://aws.amazon.com/vi/blogs/big-data/category/analytics/amazon-kinesis/kinesis-data-analytics/)_
+_Bài blog này được tham khảo từ Çağrı Çakır, Ozge Kavalci, Amit Singh, và Lorenzo Nicora vào ngày 15 THÁNG 7 NĂM 2024 trong [Amazon Managed Service cho Apache Flink](https://aws.amazon.com/vi/blogs/big-data/category/analytics/amazon-managed-service-for-apache-flink/), [Phân tích (Analytics)](https://aws.amazon.com/vi/blogs/big-data/category/analytics/), [Giải pháp Khách hàng](https://aws.amazon.com/vi/blogs/big-data/category/post-types/customer-solutions/), [Internet vạn vật (IoT)](https://aws.amazon.com/vi/blogs/big-data/category/internet-of-things/), [Kinesis Data Analytics](https://aws.amazon.com/vi/blogs/big-data/category/analytics/amazon-kinesis/kinesis-data-analytics/)_
 
-**Bài viết này được đồng chắp bút bởi Çağrı Çakır và Özge Kavalcı từ PostNL.**
 
 [**PostNL**](https://www.postnl.nl/en/) là nhà cung cấp dịch vụ bưu chính phổ cập được chỉ định cho Hà Lan và có ba đơn vị kinh doanh chính cung cấp dịch vụ chuyển phát thư, chuyển phát bưu kiện và các giải pháp logistics cho thương mại điện tử cũng như các giải pháp xuyên biên giới. Với 5.800 điểm bán lẻ, 11.000 hộp thư và hơn 900 tủ đựng bưu kiện tự động, công ty đóng vai trò quan trọng trong chuỗi giá trị logistics. Mục tiêu của họ là trở thành tổ chức giao hàng được ưu tiên lựa chọn bằng cách làm cho việc gửi và nhận bưu kiện cũng như thư từ trở nên dễ dàng nhất có thể. Với gần 34.000 nhân viên, PostNL là trung tâm của xã hội. Vào một ngày làm việc điển hình, công ty giao trung bình 1,1 triệu bưu kiện và 6,9 triệu lá thư trên khắp Bỉ, Hà Lan và Luxembourg.
 
@@ -172,41 +171,3 @@ Trong chặng đường tiếp thu ứng dụng Apache Flink, ban nòng cốt Po
 Cùng sự trợ lực mạnh mẽ từ Managed Service cho Apache Flink, cả team toàn quyền nhắm mắt thoải mái buông bỏ lo âu vào việc gầy dựng giá trị tinh hoa cho doanh nghiệp và thiết lập mô hình logic cần thiết, tuyệt nhiên hất văng sự gánh nặng phiền hà lo toan cài đặt hoặc chăm lo gánh vác việc nuôi dưỡng giữ gìn cả một cụm server máy chủ Apache Flink.
 
 Nếu muốn tìm hiểu chuyên sâu sắc thêm về nền tảng Managed Service cho Apache Flink cùng bí kíp lựa chọn tìm ra lựa chọn tính năng quản lý với API bám sát bài toán (use case) của riêng mình, hãy thử nhấp đọc tham khảo thông tin ở [**Amazon Managed Service cho Apache Flink là gì**](https://docs.aws.amazon.com/managed-flink/latest/java/what-is.html). Kế đó nếu muốn tận tay tự mình thử nghiệm nhúng tay lập trình phát triển (develop), phóng triển khai (deploy), hay điều khiển lái vận hành (operate) cụm công cụ Flink apps đặt tại AWS, vui lòng truy cập nghiên cứu tại mục [**Hội thảo Amazon Managed Service cho Apache Flink**](https://catalog.workshops.aws/managed-flink/en-US).
-
-## **Về các tác giả**
-
-<div style="display:flex; flex-direction:column; gap:1rem;">
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.1-Blog1/image_4.jpg" alt="Çağrı Çakır" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Çağrı Çakır</strong><br/>
-      Çağrı Çakır là Kỹ sư Phần mềm Trưởng cho nền tảng IoT của PostNL, nơi ông quản lý kiến trúc xử lý hàng tỷ sự kiện mỗi ngày. Là một Kiến trúc Sư Giải pháp Chuyên nghiệp được Chứng nhận của AWS (AWS Certified Solutions Architect Professional), ông chuyên về thiết kế và triển khai các kiến trúc hướng sự kiện (event-driven architectures) và các giải pháp xử lý luồng trên quy mô lớn. Ông đam mê khai thác sức mạnh của dữ liệu thời gian thực và tận tâm hướng tới việc tối ưu hóa hiệu quả hoạt động cũng như đổi mới các hệ thống có khả năng mở rộng.
-    </div>
-  </div>
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.1-Blog1/image_5.jpg" alt="Özge Kavalcı" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Özge Kavalcı</strong><br/>
-      Özge Kavalcı làm việc với vai trò là Kỹ sư Giải pháp Cấp cao cho nền tảng IoT của PostNL và có niềm đam mê xây dựng các giải pháp tiên tiến tích hợp với bối cảnh IoT. Với tư cách là Kiến trúc Sư Giải pháp được Chứng nhận của AWS, cô chuyên thiết kế và triển khai các kiến trúc serverless (phi máy chủ) có khả năng mở rộng cao và các giải pháp xử lý luồng thời gian thực có thể giải quyết được các khối lượng công việc khó lường. Nhằm mở khóa toàn bộ tiềm năng của dữ liệu thời gian thực, cô dành trọn tâm huyết để định hình tương lai của quá trình tích hợp IoT.
-    </div>
-  </div>
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.1-Blog1/image_6.jpg" alt="Amit Singh" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Amit Singh</strong><br/>
-      Amit Singh làm việc với vai trò là Kiến trúc Sư Giải pháp Cấp cao tại AWS, đồng hành cùng các khách hàng doanh nghiệp về đề xuất giá trị của AWS và tham gia vào các cuộc thảo luận kiến trúc chuyên sâu nhằm đảm bảo các giải pháp được thiết kế thành công để triển khai trên đám mây. Công việc này bao gồm cả việc xây dựng các mối quan hệ sâu sắc với các chuyên gia kỹ thuật cấp cao (senior technical individuals) để hỗ trợ họ trở thành những người ủng hộ đám mây thực thụ. Trong thời gian rảnh rỗi, anh thích dành thời gian cho gia đình và tìm hiểu thêm về mọi thứ liên quan đến đám mây.
-    </div>
-  </div>
-
-  <div style="display:flex; align-items:flex-start; gap:1rem;">
-    <img src="/images/3-BlogsTranslated/3.1-Blog1/image_7.jpg" alt="Lorenzo Nicora" style="width:120px; height:120px; object-fit:cover; border-radius:8px;" />
-    <div>
-      <strong>Lorenzo Nicora</strong><br/>
-      Lorenzo Nicora là Kiến trúc Sư Giải pháp Xử lý Luồng Cấp cao (Senior Streaming Solutions Architect) tại AWS chuyên hỗ trợ cho các khách hàng trên toàn khu vực EMEA. Anh đã có nhiều năm cống hiến để xây dựng các hệ thống chuyên sâu về dữ liệu, lấy đám mây làm trung tâm, từng làm việc trong lĩnh vực tài chính thông qua cả các công ty tư vấn cũng như các công ty công nghệ tài chính (fintech). Anh đã sử dụng sâu rộng nhiều loại công nghệ mã nguồn mở khác nhau và từng đóng góp cho một số dự án, trong đó có cả dự án Apache Flink.
-    </div>
-  </div>
-  
-</div>

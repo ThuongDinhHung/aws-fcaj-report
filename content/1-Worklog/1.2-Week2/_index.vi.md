@@ -6,26 +6,28 @@ chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-### Mục tiêu tuần 2:
+### Mục tiêu Tuần 2:
 
-- Cấp phát (Provision) cơ sở dữ liệu PostgreSQL trên AWS RDS.
-- Khởi tạo cấu trúc backend FastAPI.
+- Thực hành với các resource AWS: IAM, EC2, S3, RDS.
+- Thực hiện các bài lab cơ bản để hiểu workflow tạo và quản lý tài nguyên.
+- Học cách dọn dẹp resource sau thử nghiệm.
 
-### Công việc thực hiện trong tuần này:
+### Các công việc thực hiện trong tuần:
 
-| Day | Task | Start Date | Completion Date |
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành |
 | :-- | :--- | :--------- | :-------------- |
-| 1 | **Database Schema:** Thiết kế các bảng quan hệ cho Buildings, Telemetry History, và Commands. | 22/06/2026 | 22/06/2026 |
-| 2 | **Thiết lập AWS RDS:** Triển khai PostgreSQL RDS instance trong private subnet, cấu hình inbound rules chỉ cho phép truy cập từ EC2. | 23/06/2026 | 24/06/2026 |
-| 3 | **Khởi tạo FastAPI:** Kỹ sư Backend khởi tạo dự án FastAPI, cấu hình SQLAlchemy và Pydantic schemas. | 25/06/2026 | 26/06/2026 |
-| 4 | **Database Migration:** Thiết lập Alembic để thực hiện migrate schema và chạy bản migration đầu tiên lên RDS. | 25/06/2026 | 27/06/2026 |
-| 5 | **Bản nháp CI/CD:** Viết nháp các script triển khai để tự động pull code và khởi động lại các systemctl services trên EC2. | 28/06/2026 | 28/06/2026 |
+| 1 | **IAM & phân quyền:** Tạo IAM user, role, policy và áp dụng nguyên tắc least privilege. | 22/06/2026 | 22/06/2026 |
+| 2 | **EC2 cơ bản:** Khởi tạo EC2 instance Linux, SSH vào máy và cài đặt web server nhẹ. | 23/06/2026 | 24/06/2026 |
+| 3 | **S3 và website tĩnh:** Tạo S3 bucket, cấu hình static website, upload nội dung demo. | 24/06/2026 | 24/06/2026 |
+| 4 | **RDS thử nghiệm:** Triển khai RDS PostgreSQL, cấu hình kết nối và kiểm tra truy vấn. | 25/06/2026 | 26/06/2026 |
+| 5 | **Cleanup lab:** Xóa tài nguyên thử nghiệm không cần thiết, dọn dẹp S3, EC2 và snapshot. | 26/06/2026 | 26/06/2026 |
 
-### Thành tựu Tuần 2:
+### Kết quả Tuần 2:
 
-- Database schema đã được triển khai thành công.
-- Backend server đang hoạt động ổn định trên EC2.
+- Đã hoàn thành các lab tạo resource AWS cơ bản.
+- Hiểu rõ quy trình thiết lập, kiểm tra và dọn dẹp tài nguyên.
+- Xây dựng nền tảng cho việc triển khai website thực tế và backup ở tuần sau.
 
 ---
 
-👉 **Kết quả:** Sau Tuần 2, cơ sở dữ liệu quan hệ và nền tảng REST API đã được thiết lập thành công, sẵn sàng cho việc tiếp nhận dữ liệu (Data Ingestion) vào Tuần 3.
+👉 **Kết luận:** Tuần 2 chuyển từ làm quen sang thực hành sâu với các service AWS, bao gồm cả khởi tạo, kiểm thử và giải phóng tài nguyên sau lab.

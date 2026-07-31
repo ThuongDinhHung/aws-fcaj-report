@@ -9,31 +9,31 @@ chapter: false
 
 ### Thông tin sinh viên:
 
-&emsp; **Họ và tên:** Lê Bảo Khánh
+&emsp; **Họ và tên:** Thượng Đình Hưng
 
-&emsp; **Số điện thoại:** 0908380983
+&emsp; **Số điện thoại:** 0888027210
 
-&emsp; **Email:** lekhanh1210lhp@gmail.com
+&emsp; **Email:** hung.thuongpeanut2005@gmail.com
 
-&emsp; **Trường:** Trường Đại học Bách Khoa (HCMUT)
+&emsp; **Trường:** Trường Đại học Bách Khoa - Đại học Quốc gia TP.HCM (HCMUT)
 
-&emsp; **Ngành:** Kỹ Thuật Máy Tính
+&emsp; **Ngành:** Khoa Học Máy Tính
 
-&emsp; **Lớp:** CC23KTM1
+&emsp; **Lớp:** CC23KHM1
 
 &emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Vietnam
 
-&emsp; **Vị trí thực tập:** FCAJ Cloud Intern
+&emsp; **Vị trí thực tập:** Workforce Bootcamp - First Clould AI Journey
 
-&emsp; **Thời gian thực tập:** Từ ngày 15/06/2026 đến ngày 23/08/2026
+&emsp; **Thời gian thực tập:** Từ ngày 01/06/2026 đến ngày 14/08/2026
 
-<img src="/images/Le_Bao_Khanh.png" alt="Ảnh đại diện của bạn" width="450"/>
+<img src="/images/Profile_Picture.PNG" alt="Ảnh đại diện" width="450"/>
 
 ### Nội dung báo cáo
 
 1.  [Worklog](1-Worklog/)
 2.  [Proposal](2-Proposal/)
-3.  [Các bài blogs đã dịch](3-BlogsTranslated/)
+3.  [Các bài blogs đã đăng](3-BlogsTranslated/)
 4.  [Các events đã tham gia](4-EventParticipated/)
 5.  [Workshop](5-Workshop/)
 6.  [Tự đánh giá](6-Self-evaluation/)
