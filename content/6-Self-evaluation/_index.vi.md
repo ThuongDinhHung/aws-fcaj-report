@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-Trong suốt thời gian thực hiện dự án từ ngày **01/06/2026** đến **14/08/2026**, em đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế. Qua quá trình tham gia dự án **Enterprise IoT Cloud Dashboard**, em không chỉ củng cố được nền tảng về công nghệ mà còn phát triển rõ rệt về tinh thần tự học, tính chủ động và khả năng thích nghi với môi trường làm việc chuyên nghiệp.
+Trong suốt thời gian thực hiện dự án từ ngày **01/06/2026** đến **14/08/2026**, em đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế. Qua quá trình tham gia dự án **AWS IoT Monitoring and Control Dashboard**, em không chỉ củng cố được nền tảng về công nghệ mà còn phát triển rõ rệt về tinh thần tự học, tính chủ động và khả năng thích nghi với môi trường làm việc chuyên nghiệp.
 
 Em đã chủ động tự tìm hiểu, tự nghiên cứu và áp dụng các kiến thức mới liên quan đến **React, FastAPI** cũng như các dịch vụ **AWS Cloud** để hỗ trợ xây dựng hệ thống IoT trên nền tảng đám mây. Ngoài ra, em cũng đã chủ động trao đổi với đồng nghiệp, mentors và các thành viên trong nhóm để học hỏi kinh nghiệm, mở rộng các mối quan hệ chuyên môn và nâng cao khả năng làm việc nhóm. Qua đó, bản thân em cảm thấy tự tin hơn trong việc tiếp cận các vấn đề thực tế, xử lý công việc hiệu quả hơn và đóng góp tích cực vào tiến độ của dự án.
 

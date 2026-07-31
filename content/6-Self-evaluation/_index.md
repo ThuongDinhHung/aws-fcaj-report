@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-Throughout the project period from **June 1st, 2026** to **August 14th, 2026**, I had the opportunity to learn, practice, and apply the knowledge I acquired at school to a real-world work environment. Through participating in the **Enterprise IoT Cloud Dashboard** project, I not only strengthened my technological foundation but also significantly developed my self-learning spirit, proactiveness, and adaptability to a professional work environment.
+Throughout the project period from **June 1st, 2026** to **August 14th, 2026**, I had the opportunity to learn, practice, and apply the knowledge I acquired at school to a real-world work environment. Through participating in the **AWS IoT Monitoring and Control Dashboard** project, I not only strengthened my technological foundation but also significantly developed my self-learning spirit, proactiveness, and adaptability to a professional work environment.
 
 I proactively researched and applied new knowledge related to **React, FastAPI**, and **AWS Cloud** services to support the development of an IoT system on a cloud platform. Furthermore, I actively exchanged ideas with colleagues, mentors, and team members to learn from their experiences, expand my professional network, and improve my teamwork skills. As a result, I feel more confident in approaching real-world problems, handling work more efficiently, and making a positive contribution to the project's progress.
 
