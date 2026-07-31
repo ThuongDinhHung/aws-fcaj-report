@@ -28,6 +28,6 @@ pre: " <b> 1.2. </b> "
 - Understood the setup, testing, and cleanup process for resources.
 - Built a foundation for deploying a real website and backup in the next week.
 
----
+### Challenges and Lessons
 
-👉 **Conclusion:** Week 2 moved from onboarding to hands-on AWS service practice, including resource creation, testing, and cleanup after labs.
+The initial process of assigning IAM permissions and verifying connections between resources was quite confusing. Through each lab, I learned to work carefully and thoroughly check before deployment.

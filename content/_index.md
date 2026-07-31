@@ -21,7 +21,7 @@ chapter: false
 
 &emsp; **Class:** CC23KHM1
 
-&emsp; **Internship Company:** Amazon Web Services Vietnam Company Limited.
+&emsp; **Internship Company:** Amazon Web Services Vietnam Co., Ltd.
 
 &emsp; **Internship Position:** Workforce Bootcamp - First Clould AI Journey
 
@@ -38,3 +38,4 @@ chapter: false
 5.  [Workshop](5-Workshop/)
 6.  [Self-Assessment](6-Self-evaluation/)
 7.  [Sharing and Feedback](7-Feedback/)
+8.  [References](8-References/)

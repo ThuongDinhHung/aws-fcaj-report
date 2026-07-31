@@ -24,3 +24,7 @@ pre: " <b> 1.6. </b> "
 ### Thành tựu Tuần 6:
 
 - **Cấu trúc Frontend:** Thiết lập thành công cấu trúc ứng dụng web đáp ứng (responsive) và hoạt động đầy đủ chức năng.
+
+### Khó khăn và bài học
+
+Việc tích hợp React với API đầu tiên gặp một số khó khăn do chưa quen với cấu trúc dự án và routing. Em học được rằng cần có tư duy rõ ràng về cấu trúc frontend để phát triển bền vững.

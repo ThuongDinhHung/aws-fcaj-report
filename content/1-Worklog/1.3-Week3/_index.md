@@ -28,6 +28,6 @@ pre: " <b> 1.3. </b> "
 - Backup mechanisms, snapshots, and versioning were implemented.
 - DNS configuration and cost control practices were exercised.
 
----
+### Challenges and Lessons Learned
 
-👉 **Conclusion:** Week 3 focused on deploying the website to AWS, protecting data with backups, and standardizing cost management procedures.
+The initial DNS configuration and backup took me a long time because I was unfamiliar with the related concepts. The biggest lesson learned is the need to carefully read each step and double-check the configuration before putting it into operation.

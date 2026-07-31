@@ -29,6 +29,6 @@ pre: " <b> 1.5. </b> "
 - Cleaned the AWS environment to prevent unnecessary spending.
 - Completed the practice report and learning summary for weeks 1-5.
 
----
+### Challenges and Lessons
 
-👉 **Conclusion:** Week 5 concluded the initial AWS practice cycle with a focus on cost optimization, backup, and cleanup to keep the environment clean, secure, and efficient.
+Optimizing costs and managing initial backups required me to carefully consider each resource I was using. I learned that it's essential to develop a habit of regularly checking and cleaning up the environment.

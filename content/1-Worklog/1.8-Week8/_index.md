@@ -28,3 +28,7 @@ pre: " <b> 1.8. </b> "
 - **Optimized Performance:** Analyzed API latency and optimized PostgreSQL queries to ensure real-time responsiveness.
 - **System Resilience:** Successfully squashed critical bugs related to UI desynchronization and simulator disconnects.
 - **Transition Ready:** Completed transition documentation detailing the replacement of the Python simulator with physical YOLO Uno edge devices.
+
+### Challenges and Lessons
+
+The entire system integration process encountered numerous errors related to connectivity and data synchronization between components. I learned that end-to-end testing and error reporting from the outset are crucial.

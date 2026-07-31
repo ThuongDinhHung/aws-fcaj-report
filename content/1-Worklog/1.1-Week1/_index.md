@@ -28,6 +28,6 @@ pre: " <b> 1.1. </b> "
 - Configured budget and initial cost alerts.
 - Familiarized with and deployed basic AWS resources.
 
----
+### Challenges and Lessons
 
-👉 **Conclusion:** Week 1 established the foundation for AWS onboarding, account setup, and cost management, preparing for resource practice labs in the following weeks.
+Initially, I struggled to get acquainted with many new AWS concepts and how to configure security accounts. However, practicing step-by-step helped me better understand the service structure and basic operational processes.

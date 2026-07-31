@@ -29,6 +29,9 @@ pre: " <b> 1.5. </b> "
 - Dọn dẹp môi trường AWS để tránh chi phí không cần thiết.
 - Hoàn thiện báo cáo thực hành và bài học từ tuần 1-5.
 
+### Khó khăn và bài học
+
+Việc tối ưu chi phí và quản lý backup ban đầu khiến em phải suy nghĩ kỹ về từng resource đang dùng. Em rút ra bài học là cần có thói quen kiểm tra và dọn dẹp môi trường thường xuyên.
+
 ---
 
-👉 **Kết luận:** Tuần 5 là kết thúc vòng thực hành AWS ban đầu, với trọng tâm tối ưu chi phí, backup và cleanup để giữ môi trường sạch, an toàn và hiệu quả.

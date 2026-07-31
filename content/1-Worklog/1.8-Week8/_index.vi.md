@@ -28,3 +28,7 @@ pre: " <b> 1.8. </b> "
 - **Hiệu năng tối ưu:** Phân tích độ trễ API và tối ưu hóa truy vấn PostgreSQL, đảm bảo khả năng phản hồi theo thời gian thực.
 - **Hệ thống bền bỉ:** Khắc phục thành công các lỗi nghiêm trọng liên quan đến mất đồng bộ giao diện và mất kết nối bộ mô phỏng.
 - **Sẵn sàng chuyển giao:** Hoàn thiện tài liệu chuyển đổi, mô tả chi tiết cách thay thế phần mềm mô phỏng bằng thiết bị phần cứng YOLO Uno.
+
+### Khó khăn và bài học
+
+Quá trình tích hợp toàn bộ hệ thống gặp nhiều lỗi về kết nối và đồng bộ dữ liệu giữa các thành phần. Em học được rằng việc kiểm tra end-to-end và ghi nhận lỗi ngay từ đầu là rất cần thiết.

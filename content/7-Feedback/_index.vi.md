@@ -9,26 +9,28 @@ pre: " <b> 7. </b> "
 ### Đánh giá chung
 
 **1. Môi trường làm việc**  
-Môi trường làm việc chuyên nghiệp, các thành viên trong cộng đồng FCJ rất thân thiện và cởi mở, đặc biệt là các anh FCJ khóa trên cũng như các bạn FCJ cùng khóa với mình luôn sẵn sàng hỗ trợ, giải đáp các thắc mắc khi mình và nhóm gặp khó khăn trong các khâu thiết kế và sử dụng các dịch vụ của AWS. Vì những sự giúp đỡ đó đã giúp cho bản thân mình nhận ra những sai lầm sớm hơn, thay vì phải trải một số tiền lớn thì nhờ những sự giúp đỡ đó đã giúp mình có thêm nhiều kiến thức với sự đánh đổi chỉ bằng những câu hỏi. Không gian làm việc gọn gàng, thoải mái cũng như với tinh thần học hỏi của các bạn đã truyền động lực cho mình tập trung hơn, quyết tâm hơn với những mục tiêu đã đặt ra.
+Môi trường làm việc trong cộng đồng FCJ rất thân thiện, cởi mở và tạo nhiều điều kiện để sinh viên có thể học hỏi một cách tự nhiên và thoải mái. Các anh chị FCAJ khóa trên cũng như các bạn FCJ cùng khóa luôn sẵn sàng hỗ trợ, chia sẻ kinh nghiệm và giải đáp các thắc mắc một cách nhiệt tình. Đây là một yếu tố rất quan trọng giúp em cảm thấy tự tin hơn khi tiếp cận những kiến thức mới và làm việc với các công nghệ hiện đại.
 
-Tuy nhiên mình nghĩ lần tới nếu được thì nên có một lịch cố định cho các bạn cùng nhóm có thể lên văn phòng dễ dàng hơn thay vì cạnh tranh như hiện tại, để mọi người trong nhóm dễ dàng tiếp cận và trao đổi trực tiếp hơn vì có một số bạn chưa kịp làm quen bên ngoài lúc đầu mà chỉ có thể làm quen qua online.
+Mong các anh chị Mentor có thể mở thêm nhiều buổi event hơn nữa để tạo điều kiện cho các bạn sinh viên có thêm cơ hội giao lưu, trao đổi và học hỏi từ những người đi trước.
 
-**2. Sự hỗ trợ của mentor / team admin**
+**2. Chất lượng tài liệu và video tự học**
 
-Các anh Mentors cực kì tâm huyết và tậm tâm không chỉ chất lượng mà còn số lượng các anh Mentors cực kì nhiều, sẵn sàng hỗ trợ tụi mình cực kì nhiều, không cần biết thời gian khi nào, thậm chí đôi lần 2-3 giờ sáng các anh vẫn còn đưa ra những feedback để tụi mình chỉnh sửa kịp thời deadline. Không dừng lại ở việc hỗ trợ các anh còn chia sẻ những kiến thức bổ ích được tích góp qua kinh nghiệm làm việc của các anh và đó cũng là những bài học vô giá mà FCJ đem lại cho mình. Việc mình thích ở các anh đó là khơi gợi lên sự tò mò cũng như các lỗi sai mà mình mắc phải trong quá trình học tập và làm việc, thay vì đưa ra đáp án thì các anh đưa mình đến với những tài liệu chính thống để mình tự tìm ra câu trả lời cũng như khắc cốt ghi tâm các sai lầm đó để không mắc phải lần sau.
+Các tài liệu và video do các anh chị cung cấp rất đầy đủ, chi tiết và có tính ứng dụng cao. Đặc biệt, các bài lab hands-on được thiết kế theo từng bước rất dễ hiểu, giúp em có thể tự học và thực hành hiệu quả hơn. Ngoài ra, trong quá trình làm lab, khi gặp vấn đề phát sinh, các anh chị cũng hỗ trợ rất nhiệt tình và kịp thời tại văn phòng. Đây là một điểm em đánh giá rất cao và vô cùng biết ơn.
 
-**3. Sự phù hợp giữa công việc và chuyên ngành học**
+**3. Nội dung đa dạng và phong phú - không chỉ là kiến thức chuyên môn**
 
-Công việc của mình thực hiện giống như mảnh ghép thiếu còn sót khi mình học ở trường, việc phát triển các sản phẩm chỉ nằm ở local khác với việc phát triển một sản phẩm hướng đến người dùng nhiều hơn, cần phải xử lý nhiều vấn đề hơn đặc biệt về bảo mật cũng như tính thống nhất của phần mềm. Việc làm những công việc khó hơn và nâng cao hơn trong mảng học của mình đã giúp mình không còn "ngại" việc phải làm việc với nó nữa. Nhờ vậy mình vừa củng cố kiến thức lập trình vừa học được các kĩ năng devops và các kĩ năng mềm khác như làm việc nhóm, giao tiếp, ... đã giúp mình phát triển rất nhiều ở hiện tại, thậm chí cả tương lai sau này.
+Bên cạnh những nội dung chuyên môn sâu về AWS, các buổi event còn mang đến cho em nhiều góc nhìn khác nhau về thị trường việc làm, cách làm việc trong môi trường chuyên nghiệp và các kỹ năng cần thiết để phát triển bản thân. Điều này giúp em không chỉ nâng cao kiến thức kỹ thuật mà còn hiểu rõ hơn về định hướng nghề nghiệp trong tương lai.
 
-**4. Cơ hội học hỏi & phát triển kỹ năng**  
-Trong quá trình thực hiện dự án từ **15/06/2026** đến **23/08/2026**, mình học được nhiều kĩ năng mới không chỉ về chuyên ngành mình đang học mà còn các kĩ năng mềm khác, mình được làm việc với những người mới, với những người không cùng chuyên ngành, qua đó mình có được những góc nhìn khác nhau của từng chuyên ngành cũng như kĩ năng thông qua việc chia sẻ giữa các thành viên trong nhóm. Mình tham dự được nhiều sự kiện hay ho của các anh đã có kinh nghiệm nhiều ở các tập đoàn lớn, học được cách các anh vận dụng AI vào công việc cũng như các kĩ năng nâng cao khác của lập trình giúp mình định hướng tốt hơn cho sự nghiệp mình đang theo đuổi
+**4. Phong cách làm việc chuyên nghiệp và hiệu quả**
 
-**5. Văn hóa & tinh thần đồng đội**  
-Văn hóa công ty rất tích cực, mọi người trong công ty đều hỗ trợ tận tình với tinh thần học hỏi và chia sẻ các kiến thức là chính, trong quá trình làm việc mọi người làm việc cực kì tập trung nhưng cũng có những lúc cực kì vui vẻ. Khi tới deadline thì mọi người đều cùng nhau cố gắng, hỗ trợ nhau không phân biệt vị trí nào, người nào xong việc thì hỗ trợ những người chưa xong, người biết hỗ trợ người không biết, chỉ cần có vấn đề là sẽ được mọi người hỗ trợ giải quyết vấn đề đó nhanh và hiệu quả nhất. Điều này giúp mình dễ dàng hòa đồng với mọi người dù chỉ ở vai trò là thực tập sinh
+Phương pháp giảng dạy và tổ chức hoạt động của chương trình rất chuyên nghiệp, logic và dễ tiếp cận. Các nội dung được truyền đạt rõ ràng, có hệ thống và gắn liền với thực tế, từ đó giúp em dễ dàng áp dụng vào việc học và công việc. Bản thân em cũng thấy được sự hiệu quả trong cách tiếp cận vấn đề, cách giải quyết công việc và cách làm việc.
+
+**5. Cơ hội học hỏi & phát triển kỹ năng**
+
+Chương trình mang lại cho em rất nhiều cơ hội để học hỏi và phát triển bản thân, không chỉ về kỹ năng chuyên môn mà còn về kỹ năng mềm như làm việc nhóm, giao tiếp, tư duy phản biện và khả năng tự học. Qua những trải nghiệm này, em nhận thấy bản thân đã trưởng thành hơn, tự tin hơn và có thêm động lực để tiếp tục khám phá, rèn luyện và phát triển em trong tương lai.
 
 ---
 
 ### Một số câu hỏi khác
 
-- Điều mình hài lòng nhất trong khoảng thời gian này đó là tinh thần của các FCJer, một tinh thần sẵn sàng chia sẻ tất cả mọi thứ nằm trong tầm hiểu biết của người đó, không bỏ ai ở lại phía sau cả. Với một tinh thần như thế giúp mình phần nào hiểu được FCJ không phải là một chương trình mà đó là cả một cộng đồng ham học, sẵn sàng chia sẻ các kiến thức mới đến với các bạn thực tập sinh không chỉ mình mà còn rất nhiều người chưa được tiếp cận với nó.
+- Mong các anh chị FCAJ có thể lan tỏa tinh thần này đến nhiều trường đại học khác. Nếu được, năm sau mong các anh chị có thể tiếp tục mở rộng và tuyển thêm nhiều sinh viên hơn cho Đại học Bách Khoa Hồ Chí Minh ạ.

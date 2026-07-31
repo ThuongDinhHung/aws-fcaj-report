@@ -15,7 +15,7 @@ chapter: false
 
 &emsp; **Email:** hung.thuongpeanut2005@gmail.com
 
-&emsp; **Trường:** Trường Đại học Bách Khoa - Đại học Quốc gia TP.HCM (HCMUT)
+&emsp; **Trường:** Trường Đại học Bách Khoa (HCMUT)
 
 &emsp; **Ngành:** Khoa Học Máy Tính
 
@@ -38,3 +38,4 @@ chapter: false
 5.  [Workshop](5-Workshop/)
 6.  [Tự đánh giá](6-Self-evaluation/)
 7.  [Chia sẻ, đóng góp ý kiến](7-Feedback/)
+8.  [Tài liệu tham khảo](8-References/)

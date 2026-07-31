@@ -28,3 +28,7 @@ pre: " <b> 1.7. </b> "
 - **Interactive Control Panel:** Built a fully functional control panel allowing admins to toggle Fan, Lights, and Curtains.
 - **Command Integration:** Connected UI components to the backend `/command` API using Axios POST requests.
 - **Enhanced UX:** Implemented synchronous loading states while waiting for device acknowledgment and refined the overall "Enterprise BMS" aesthetic.
+
+### Challenges and Lessons
+
+Connecting the UI to the backend and handling the initial loading state required many attempts to get the flow right. The lesson learned is the importance of understanding the data flow before implementing an interactive interface.

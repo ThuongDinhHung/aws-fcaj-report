@@ -9,24 +9,28 @@ pre: " <b> 7. </b> "
 ### Overall Evaluation
 
 **1. Working Environment**  
-The working environment is professional; members of the FCJ community are very friendly and open. In particular, the FCJ seniors as well as fellow FCJ members in my cohort were always ready to support and answer questions when my team and I faced difficulties in designing and using AWS services. Because of that help, I realized my mistakes earlier. Instead of having to pay a large amount of money [for cloud costs], that assistance helped me gain more knowledge with the only trade-off being the questions asked. The workspace is neat and comfortable, and the learning spirit of my peers motivated me to be more focused and determined with the goals I had set.
+The working environment within the FCJ community is very friendly, open, and provides many opportunities for students to learn naturally and comfortably. Senior FCJ members and fellow FCJ students are always ready to support, share experiences, and enthusiastically answer questions. This is a very important factor that helps me feel more confident when approaching new knowledge and working with modern technologies.
 
-However, I think that next time, if possible, there should be a fixed schedule so that team members can come to the office more easily instead of competing [for slots] as is currently the case. This would allow everyone in the group to access and exchange ideas directly more easily, as some members did not have time to get to know each other outside and could only interact online initially.
+I hope the mentors can organize more events to provide students with more opportunities to network, exchange ideas, and learn from experienced professionals.
 
-**2. Support from Mentor / Team Admin**  
-The Mentors are extremely dedicated and conscientious; not only is the quality high, but the number of Mentors is also significant, and they are ready to support us extensively. Regardless of the time—sometimes even at 2-3 AM—they still provided feedback so we could make edits in time for the deadline. Not stopping at support, they also shared useful knowledge accumulated through their work experience, which are invaluable lessons that FCJ brought to me. What I like about them is that they spark curiosity regarding the mistakes I made during the learning and working process. Instead of giving the answer, they guided me to official documentation so I could find the answer myself and deeply ingrain those mistakes so as not to repeat them next time.
+**2. Quality of Self-Study Materials and Videos**
 
-**3. Relevance of Work to Academic Major**  
-The work I performed was like the missing puzzle piece from my studies at university. Developing products locally is different from developing a product that is more user-oriented, which requires handling more issues, especially regarding security as well as software consistency. Doing harder and more advanced tasks in my field of study has helped me no longer feel "afraid" of working with them. Thanks to this, I both consolidated my programming knowledge and learned DevOps skills and other soft skills such as teamwork, communication, etc., which has helped me develop significantly in the present and even for the future.
+The materials and videos provided by the mentors are very comprehensive, detailed, and highly applicable. In particular, the hands-on lab exercises are designed step-by-step and easy to understand, allowing me to learn and practice more effectively. Furthermore, during the lab sessions, the mentors provided enthusiastic and timely support at the office whenever problems arose. This is something I highly appreciate and am extremely grateful for.
 
-**4. Learning & Skill Development Opportunities**  
-During the internship period from **15/06/2026** to **23/08/2026**, I learned many new skills, not only regarding my major but also other soft skills. I got to work with new people, with people not from the same major, thereby gaining different perspectives of each major as well as skills through sharing among group members. I attended many cool events hosted by seniors with extensive experience in large corporations, learning how they apply AI to work as well as other advanced programming skills, helping me better orient the career I am pursuing.
+**3. Diverse and Rich Content - Beyond Professional Knowledge**
 
-**5. Company Culture & Team Spirit**  
-The company culture is very positive; everyone supports each other enthusiastically with a primary spirit of learning and sharing knowledge. During work, everyone is extremely focused, but there are also times that are extremely fun. When deadlines approach, everyone strives together, supporting each other regardless of position; those who are finished help those who are not, and those who know help those who don't. As long as there is a problem, everyone will support solving that problem as quickly and effectively as possible. This helped me easily integrate with everyone, even just in the role of an intern.
+Besides in-depth professional content about AWS, the events also gave me many different perspectives on the job market, working in a professional environment, and essential skills for personal development. This helped me not only improve my technical knowledge but also gain a clearer understanding of my future career path.
+
+**4. Professional and Efficient Work Style**
+
+The program's teaching methods and activity organization are very professional, logical, and accessible. The content is clearly and systematically presented, closely related to real-world situations, making it easy for me to apply it to my studies and work. I myself have seen the effectiveness in the approach to problem-solving, problem-solving, and work methods.
+
+**5. Opportunities for Learning & Skill Development**
+
+The program provided me with many opportunities to learn and develop myself, not only in professional skills but also in soft skills such as teamwork, communication, critical thinking, and self-learning. Through these experiences, I feel I have become more mature, more confident, and more motivated to continue exploring, training, and developing myself in the future.
 
 ---
 
-### Additional Questions
+### Other Questions
 
-The thing I am most satisfied with during the internship period is the spirit of the FCJers, a spirit ready to share everything within their knowledge, leaving no one behind. Such a spirit helped me partly understand that FCJ is not just a program, but an entire community eager to learn, ready to share new knowledge with interns—not just me, but many others who have not yet had access to it.
+- I hope that the FCAJ team can spread this spirit to many other universities. If possible, I hope that next year you can continue to expand and recruit more students for Ho Chi Minh City University of Technology.

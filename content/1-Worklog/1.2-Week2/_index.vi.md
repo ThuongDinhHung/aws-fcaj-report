@@ -28,6 +28,8 @@ pre: " <b> 1.2. </b> "
 - Hiểu rõ quy trình thiết lập, kiểm tra và dọn dẹp tài nguyên.
 - Xây dựng nền tảng cho việc triển khai website thực tế và backup ở tuần sau.
 
----
+### Khó khăn và bài học
 
-👉 **Kết luận:** Tuần 2 chuyển từ làm quen sang thực hành sâu với các service AWS, bao gồm cả khởi tạo, kiểm thử và giải phóng tài nguyên sau lab.
+Việc phân quyền IAM và kiểm tra kết nối giữa các tài nguyên ban đầu khá dễ nhầm lẫn. Qua từng lab, em học được cách làm việc cẩn thận và kiểm tra kỹ trước khi triển khai.
+
+---

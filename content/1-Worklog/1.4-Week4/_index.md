@@ -28,6 +28,6 @@ pre: " <b> 1.4. </b> "
 - Practiced cleaning up resources after each lab.
 - Set up basic monitoring and performed cost review to avoid waste.
 
----
+### Challenges and Lessons
 
-👉 **Conclusion:** Week 4 reinforced AWS resource management skills, introduced advanced lab scenarios, and practiced cleanup to keep the environment clean and cost-effective.
+Advanced labs require precision in configuration and resource monitoring. I learned that cleanup and cost checking after each experiment are crucial.

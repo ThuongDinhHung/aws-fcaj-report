@@ -28,6 +28,8 @@ pre: " <b> 1.3. </b> "
 - Đã thiết lập cơ chế backup dữ liệu, snapshot và versioning.
 - Đã thực hành cấu hình DNS và kiểm soát chi phí.
 
----
+### Khó khăn và bài học
 
-👉 **Kết luận:** Tuần 3 tập trung vào việc đưa website lên môi trường AWS thực tế, bảo vệ dữ liệu bằng backup và chuẩn hoá quy trình quản lý chi phí.
+Việc cấu hình DNS và backup ban đầu khiến em mất thời gian vì chưa quen với các khái niệm liên quan. Bài học lớn là cần đọc kỹ từng bước và kiểm tra lại cấu hình trước khi đưa vào vận hành.
+
+---

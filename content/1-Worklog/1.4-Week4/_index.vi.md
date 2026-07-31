@@ -28,6 +28,9 @@ pre: " <b> 1.4. </b> "
 - Đã luyện tập cleanup tài nguyên sau mỗi bài lab.
 - Thiết lập giám sát cơ bản và đánh giá chi phí để tránh lãng phí.
 
+### Khó khăn và bài học
+
+Các lab nâng cao đòi hỏi sự chính xác trong cấu hình và giám sát tài nguyên. Em học được rằng việc cleanup và kiểm tra chi phí sau mỗi lần thử nghiệm là rất quan trọng.
+
 ---
 
-👉 **Kết luận:** Tuần 4 giúp củng cố kỹ năng quản lý resource AWS, làm quen với các bài lab phức tạp và thực hành dọn dẹp để giữ môi trường sạch và tiết kiệm.

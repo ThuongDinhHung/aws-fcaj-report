@@ -28,6 +28,8 @@ pre: " <b> 1.1. </b> "
 - Thiết lập ngân sách và cảnh báo chi phí ban đầu.
 - Làm quen và triển khai thử nghiệm các tài nguyên AWS cơ bản.
 
----
+### Khó khăn và bài học
 
-👉 **Kết luận:** Tuần 1 đã tạo nền tảng cho việc làm quen với AWS, thiết lập tài khoản và quản lý chi phí, sẵn sàng cho các bài lab thực hành tài nguyên trong các tuần tiếp theo.
+Ban đầu em gặp khó khăn khi làm quen với nhiều khái niệm AWS mới và cách cấu hình tài khoản bảo mật. Tuy nhiên, việc thực hành từng bước giúp em hiểu rõ hơn về cấu trúc dịch vụ và quy trình vận hành cơ bản.
+
+---

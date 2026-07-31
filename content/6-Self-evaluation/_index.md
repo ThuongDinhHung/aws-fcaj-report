@@ -6,10 +6,9 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-Throughout my internship program from **15/06/2026** to **23/08/2026**, I had the opportunity to learn, train, and apply the knowledge equipped at school into a real-world working environment.
-I participated **in learning AWS services, as well as applying learned knowledge into an Enterprise IoT Cloud Dashboard project**, thereby improving **teamwork skills, task allocation for team members, and especially achieving desired skills such as React, FastAPI, Docker, and applying AWS services to support cloud-based application development**.
+Throughout the project period from **June 1st, 2026** to **August 14th, 2026**, I had the opportunity to learn, practice, and apply the knowledge I acquired at school to a real-world work environment. Through participating in the **Enterprise IoT Cloud Dashboard** project, I not only strengthened my technological foundation but also significantly developed my self-learning spirit, proactiveness, and adaptability to a professional work environment.
 
-Regarding professional conduct, I always strive to complete tasks well, adhere to regulations, and actively exchange with colleagues to improve work efficiency.
+I proactively researched and applied new knowledge related to **React, FastAPI**, and **AWS Cloud** services to support the development of an IoT system on a cloud platform. Furthermore, I actively exchanged ideas with colleagues, mentors, and team members to learn from their experiences, expand my professional network, and improve my teamwork skills. As a result, I feel more confident in approaching real-world problems, handling work more efficiently, and making a positive contribution to the project's progress.
 
 To reflect objectively on the internship process, I would like to self-assess based on the criteria below:
 
@@ -17,7 +16,7 @@ To reflect objectively on the internship process, I would like to self-assess ba
 | :-- | :--------------------------------------- | :-------------------------------------------------------------------------------------------- | :--- | :--- | :------ |
 | 1   | **Professional knowledge and skills**    | Understanding of the industry, applying knowledge to reality, tool usage skills, work quality | ✅   | ☐    | ☐       |
 | 2   | **Learning ability**                     | Absorbing new knowledge, learning quickly                                                     | ☐    | ✅   | ☐       |
-| 3   | **Proactivity**                          | Self-researching, accepting tasks without waiting for instructions                            | ✅   | ☐    | ☐       |
+| 3   | **Proactivity**                          | Self-researching, accepting tasks without waiting for instructions                            | ☐   | ✅    | ☐       |
 | 4   | **Sense of responsibility**              | Completing work on time, ensuring quality                                                     | ✅   | ☐    | ☐       |
 | 5   | **Discipline**                           | Adhering to time, regulations, and work processes                                             | ✅   | ☐    | ☐       |
 | 6   | **Eagerness to improve**                 | Willingness to receive feedback and improve oneself                                           | ✅   | ☐    | ☐       |
@@ -30,9 +29,8 @@ To reflect objectively on the internship process, I would like to self-assess ba
 
 ### Areas for Improvement
 
-- Enhance discipline and strictly adhere to the regulations of the company or any organization.
-- Train myself in persistence with specific tasks instead of drifting to other issues that cause distractions.
-- Improve the mindset for problem-solving.
-- Improve communication skills and the articulation of personal issues to Mentors as well as teammates.
-- Need to research and learn more about new technologies, and learn to apply them rather than just learning for knowledge's sake.
-- Support group members more in work as well as in learning.
+- Continue to hone my communication skills and present issues more clearly and logically to mentors and teammates.
+- Strengthen my problem-solving thinking, especially when facing complex situations during system development.
+- Improve my time management skills and focus on each task for greater efficiency.
+- Continue to expand my knowledge of AWS Cloud and new technologies, and apply them more effectively in practice.
+- Enhance support and collaboration with team members to contribute more strongly to the common goal.

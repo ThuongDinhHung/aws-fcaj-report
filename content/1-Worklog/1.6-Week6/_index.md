@@ -24,3 +24,7 @@ pre: " <b> 1.6. </b> "
 ### Week 6 Achievements:
 
 - **Frontend Structure:** Functional, responsive web application structure established.
+
+### Challenges and Lessons
+
+Integrating React with the API initially presented some difficulties due to unfamiliarity with project structure and routing. I learned that a clear understanding of frontend architecture is essential for sustainable development.

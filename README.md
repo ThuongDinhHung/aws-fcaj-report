@@ -12,9 +12,9 @@ YOLO UNO thu thập nhiệt độ, độ ẩm và giá trị ánh sáng rồi g�
 
 Thiết bị thăm dò lệnh đang chờ, thực thi lệnh một lần và gửi ACK để backend chuyển trạng thái từ `Pending` sang `Executed`. Amazon CloudWatch thu thập log backend, theo dõi các metric của EC2/RDS và đánh giá các cảnh báo đã cấu hình.
 
-- **Người biên soạn báo cáo:** Lê Bảo Khánh
+- **Người biên soạn báo cáo:** Thượng Đình Hưng
 - **Đơn vị:** Trường Đại học Bách Khoa TP.HCM (HCMUT) – Khoa Khoa học và Kỹ thuật Máy tính
-- **Workshop:** [Xem báo cáo trực tuyến](https://lekhanh1210lhp-cyber.github.io/aws-fcj-report/)
+- **Workshop:** [Xem báo cáo trực tuyến](https://thuongdinhhung.github.io/aws-fcaj-report/)
 
 ---
 
@@ -94,8 +94,8 @@ Chi tiết đóng góp và phần nhìn lại riêng của từng thành viên �
 
 - `content/1-Worklog/`: Nhật ký công việc.
 - `content/2-Proposal/`: Đề xuất dự án.
-- `content/3-BlogsTranslated/`: Bài viết đã dịch.
-- `content/4-EventParticipated/`: Sự kiện đã tham gia.
+- `content/3-BlogsTranslated/`: Các bài blogs đã đăng.
+- `content/4-EventParticipated/`: Các sự kiện đã tham gia.
 - `content/5-Workshop/`: Workshop AWS IoT Dashboard bằng tiếng Anh và tiếng Việt.
 - `content/6-Self-evaluation/`: Tự đánh giá.
 - `content/7-Feedback/`: Phản hồi.
@@ -120,16 +120,8 @@ hugo --minify
 
 ---
 
-## 🔐 Lưu ý bảo mật
-
-- Không đưa `.env`, `.pem`, khóa riêng, mật khẩu hoặc `hardware/include/secrets.h` lên Git.
-- Chỉ cho phép RDS nhận kết nối PostgreSQL từ Security Group của EC2.
-- Giới hạn SSH theo địa chỉ IP quản trị.
-- Không ghi cố định AWS access key trong mã nguồn.
-- Dùng IAM Role cho quyền của CloudWatch Agent.
-
 ---
 
 ## 📄 Bản quyền
 
-Copyright © 2026 Lê Bảo Khánh – HCMUT. All rights reserved.
+Copyright © 2026 Thượng Đình Hưng – HCMUT. All rights reserved.

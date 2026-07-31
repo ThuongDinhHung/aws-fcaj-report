@@ -28,3 +28,7 @@ pre: " <b> 1.7. </b> "
 - **Bảng điều khiển Tương tác:** Xây dựng Control Panel hoạt động đầy đủ, cho phép admin bật/tắt Quạt, Đèn, Rèm.
 - **Tích hợp API Điều khiển:** Kết nối các thành phần UI với API `/command` của backend thông qua Axios POST requests.
 - **Cải thiện UX:** Triển khai trạng thái loading đồng bộ khi chờ thiết bị phản hồi và hoàn thiện giao diện chuẩn "Enterprise BMS".
+
+### Khó khăn và bài học
+
+Việc kết nối UI với backend và xử lý trạng thái loading ban đầu khiến em phải thử nhiều lần để làm đúng luồng. Bài học là cần hiểu rõ luồng dữ liệu trước khi triển khai giao diện tương tác.
