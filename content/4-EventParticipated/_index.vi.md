@@ -54,6 +54,8 @@ Trong suốt quá trình học tập, tôi đã tham gia năm sự kiện. Mỗi
 
 &emsp;**Vai trò:** Người tham dự
 
+---
+
 ### [Sự kiện 5](4.5-Event5/)
 
 &emsp;**Tên sự kiện:** AWS FCAJ Agent Forge - Tìm hiểu chuyên sâu - Ngày 1

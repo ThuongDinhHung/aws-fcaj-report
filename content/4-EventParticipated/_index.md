@@ -54,6 +54,8 @@ During my learning journey, I participated in five events. Each one was a memora
 
 &emsp;**Role:** Attendee
 
+---
+
 ### [Event 5](4.5-Event5/)
 
 &emsp;**Event Name:** AWS FCAJ Agent Forge - Deepdive - Day 1
