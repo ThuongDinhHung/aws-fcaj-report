@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-During my learning journey, I participated in four events. Each one was a memorable experience that provided new, interesting, and useful knowledge, along with gifts and wonderful moments.
+During my learning journey, I participated in five events. Each one was a memorable experience that provided new, interesting, and useful knowledge, along with gifts and wonderful moments.
 
 ### [Event 1](4.1-Event1/)
 
@@ -51,5 +51,15 @@ During my learning journey, I participated in four events. Each one was a memora
 &emsp;**Date:** July 25, 2026
 
 &emsp;**Location:** 36th Floor, Bitexco Tower, 02 Hai Trieu Street, District 1, Ho Chi Minh City
+
+&emsp;**Role:** Attendee
+
+### [Event 5](4.5-Event5/)
+
+&emsp;**Event Name:** AWS FCAJ Agent Forge - Deepdive - Day 1
+
+&emsp;**Date:** August 1, 2026
+
+&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, District 1, Ho Chi Minh City
 
 &emsp;**Role:** Attendee

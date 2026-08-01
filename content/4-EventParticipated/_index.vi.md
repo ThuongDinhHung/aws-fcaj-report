@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-Trong suốt quá trình học tập, tôi đã tham gia bốn sự kiện. Mỗi sự kiện đều là một trải nghiệm đáng nhớ, mang lại những kiến thức mới mẻ, thú vị và hữu ích, cùng với những món quà và những khoảnh khắc tuyệt vời.
+Trong suốt quá trình học tập, tôi đã tham gia năm sự kiện. Mỗi sự kiện đều là một trải nghiệm đáng nhớ, mang lại những kiến thức mới mẻ, thú vị và hữu ích, cùng với những món quà và những khoảnh khắc tuyệt vời.
 
 ### [Sự kiện 1](4.1-Event1/)
 
@@ -51,5 +51,15 @@ Trong suốt quá trình học tập, tôi đã tham gia bốn sự kiện. Mỗ
 &emsp;**Thời gian:** 25/07/2026
 
 &emsp;**Địa điểm:** Tầng 36, Tháp Bitexco, 02 Hải Triều, Quận 1, TP. Hồ Chí Minh
+
+&emsp;**Vai trò:** Người tham dự
+
+### [Sự kiện 5](4.5-Event5/)
+
+&emsp;**Tên sự kiện:** AWS FCAJ Agent Forge - Tìm hiểu chuyên sâu - Ngày 1
+
+&emsp;**Thời gian:** 01/08/2026
+
+&emsp;**Địa điểm:** Tầng 26, Tháp Bitexco, 02 Hải Triều, Quận 1, TP. Hồ Chí Minh
 
 &emsp;**Vai trò:** Người tham dự
